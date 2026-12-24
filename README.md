@@ -133,7 +133,7 @@ python reproduction/check_guide.py
 
 ## Citation
 
-[Download BibTeX]({site}cite.bib) · [CITATION.cff](CITATION.cff)
+[Download BibTeX](https://chengxi271-commits.github.io/fast-evidence-slow-certificates/cite.bib) · [CITATION.cff](CITATION.cff)
 
 ```bibtex
 @inproceedings{chen2027fast,
