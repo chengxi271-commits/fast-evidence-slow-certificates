@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the AAMAS 2027 paper when using these materials."
+type: software
+title: "Fast Evidence, Slow Certificates: Feedback under Persistent Withholding"
+authors:
+  - family-names: Chen
+    given-names: Yixi
+    affiliation: The University of Hong Kong
+    orcid: "https://orcid.org/0009-0004-7084-0395"
+repository-code: "https://github.com/chengxi271-commits/fast-evidence-slow-certificates"
+url: "https://chengxi271-commits.github.io/fast-evidence-slow-certificates/"
+keywords:
+  - multi-agent systems
+  - evidence feedback
+  - stochastic discovery
+  - persistent faults
+preferred-citation:
+  type: conference-paper
+  title: "Fast Evidence, Slow Certificates: Feedback under Persistent Withholding"
+  authors:
+    - family-names: Chen
+      given-names: Yixi
+      orcid: "https://orcid.org/0009-0004-7084-0395"
+  year: 2027
+  collection-title: "Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"
+  conference:
+    name: "26th International Conference on Autonomous Agents and Multiagent Systems"
+    alias: "AAMAS 2027"
+    city: Hanoi
+    country: VN
+  url: "https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf"
