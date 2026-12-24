@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How should multi-agent search balance broad checks and focused steps to finish proofs before a deadline under withholding?">
+<meta name="theme-color" content="#0b2331">
+<title>Fast Evidence, Slow Certificates · Yixi Chen · AAMAS 2027</title>
+<meta property="og:title" content="Fast Evidence, Slow Certificates">
+<meta property="og:type" content="website">
+<meta property="og:description" content="How should multi-agent search balance broad checks and focused steps to finish proofs before a deadline under withholding?">
+<meta property="og:image" content="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/preview.png">
+<meta property="og:url" content="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b2331'/%3E%3Cpath d='M5 5h10v10H5z' fill='%236ce2c8'/%3E%3Cpath d='M17 5h10v10H17z' fill='%23ffd07d'/%3E%3Cpath d='M5 17h10v10H5z' fill='%23ff917d'/%3E%3Cpath d='M17 17h10v10H17z' fill='white'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--page:#f9f9f4;--ink:#0b2331;--ocean:#136b66;--dark:#0c2635;--teal:#6ce2c8;--gold:#ffd07d;--coral:#ff917d;--hair:#cedbd7;--serif:Georgia,"Times New Roman",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:"Segoe UI",system-ui,sans-serif}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.52 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}svg{display:block}a{color:var(--ocean);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration:underline}button,input{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button{background:none;border:0;padding:0}button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d99627;outline-offset:4px}button:disabled{cursor:default}a svg{display:inline;vertical-align:middle}main,nav,footer{width:min(1168px,92%);margin:auto}
+nav,.navlinks,.brand,.byline,.actions,.xbar,.modes,.control-head,.metric,.section-head,.bigrow,.tiprow,footer,.links,.statkey,.ticklabels{display:flex;align-items:center}
+nav,footer,.xbar,.metric,.control-head,.section-head,.bigrow,.ticklabels{justify-content:space-between}
+nav{height:74px;border-bottom:1px solid var(--hair)}.brand{font:600 13px/1.3 var(--mono);gap:13px;letter-spacing:.07em;color:var(--ink);text-decoration:none}.brand i{font-style:normal;color:#60777a;font-weight:400}.mark{width:27px;height:27px}.navlinks{gap:25px;font-size:15px;font-weight:600}.navlinks a,footer a{color:var(--ink);text-decoration:none}.navlinks a:hover,footer a:hover{color:var(--ocean);text-decoration:underline}.navlinks a:last-child{background:var(--ink);color:white;border-radius:7px;padding:8px 15px}
+.mast{padding:38px 0 31px}h1,h2{font-family:var(--serif);font-weight:400}h1{font-size:clamp(44px,5.65vw,81px);letter-spacing:-.052em;line-height:1.04}h1 em{font-weight:400;color:var(--ocean)}.subtitle{font-size:clamp(19px,2vw,27px);font-family:var(--serif);letter-spacing:-.018em}.byline{color:#4c6067;gap:9px;font-size:14px}.byline a{color:var(--ink);font-weight:600}.mast .bigrow{gap:8px 20px;flex-wrap:wrap;margin-top:11px}.accent{color:var(--ocean)}
+.card{border-radius:20px;padding:27px 34px 24px;background:var(--ink);color:#f4f7f1;box-shadow:0 12px 30px -21px #0b233166;--hair:#314b5b}.overline,.tag{font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.105em}.overline{color:var(--ocean);margin-bottom:9px}.card .overline{color:var(--teal)}.card h2{font-size:clamp(24px,2.2vw,31px);line-height:1.2;letter-spacing:-.018em}.xbar{gap:12px;align-items:end;flex-wrap:wrap}.modewrap{display:flex;align-items:center;gap:12px}.modes{gap:3px;border:1px solid var(--hair);border-radius:10px;padding:3px;flex-shrink:0}.modes button{border-radius:6px;padding:7px 12px;color:inherit;font-size:14px;font-weight:600;line-height:1.4}.modes button:hover{background:#92afb626}.modes button[aria-pressed=true]{background:var(--ink);color:#fff}.card .modes button[aria-pressed=true]{background:#dff6ee;color:var(--ink)}
+.plotlayout{display:grid;grid-template-columns:1fr minmax(278px,31%);gap:30px;align-items:center;margin:15px 0 11px}.plot{width:100%;min-width:0;position:relative}#chart{width:100%;height:clamp(255px,23vw,320px);cursor:crosshair;overflow:visible;touch-action:pan-y;user-select:none}#chart text{font:13px var(--mono);fill:#bdd1d9}#chart [data-t]{font-weight:600;fill:var(--ink)}.key{padding-left:24px;border-left:1px solid var(--hair);min-width:0}.key .tag{color:#b2c9ce}.metric{padding:14px 0;gap:7px;border-bottom:1px solid var(--hair);color:var(--tint)}.metric:last-child{border:0}.name{display:flex;gap:9px;align-items:center;font-weight:600;font-size:15px;color:#f8fbfa}.name svg{flex-shrink:0}.num{font:500 clamp(23px,1.95vw,29px)/1.3 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}.num sup{font:500 .62em var(--mono);letter-spacing:-.04em}.num.sci{font-size:clamp(18px,1.48vw,22px)}.subval{font:12px/1.4 var(--mono);color:#b8cbd4;padding-left:35px;margin-top:4px}
+.controls{border-top:1px solid var(--hair);padding-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:40px}.control-head{line-height:1.3;margin-bottom:2px}.control-head label{font-size:15px;font-weight:600}.control-head output{font:600 17px var(--mono);color:var(--tint)}.control{--tint:var(--teal)}.control:last-child{--tint:var(--gold)}input[type=range]{width:100%;height:29px;margin:0;display:block;background:transparent;appearance:none;-webkit-appearance:none;accent-color:var(--tint);touch-action:pan-y}input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:5px;background:linear-gradient(90deg,var(--tint) var(--part),#3b5462 var(--part))}input[type=range]::-moz-range-track{background:#3b5462;height:5px;border-radius:5px}input[type=range]::-moz-range-progress{height:5px;background:var(--tint)}input[type=range]::-webkit-slider-thumb{appearance:none;height:17px;width:17px;background:var(--tint);border-radius:50%;margin-top:-6px;border:2px solid var(--ink);box-shadow:0 0 0 1px var(--tint)}input[type=range]::-moz-range-thumb{background:var(--tint);border:2px solid #102735;border-radius:50%}.ticklabels{font:12px/1.2 var(--mono);color:#b8ced6}.actions{flex-wrap:wrap;gap:10px;font-size:13px;margin-top:16px}.actions button{border:1px solid #45606c;border-radius:7px;padding:6px 11px;min-height:32px;line-height:1.35;font-weight:500}.actions button:hover{background:#264554}.actions .reset{margin-left:auto;border:0;text-decoration:underline;text-underline-offset:3px;color:#d2e2e6}.actions a{color:#d8e7ea}.details{padding:0 1px}.tiprow{gap:24px;margin-top:18px;align-items:baseline}.tiprow p{flex:1;color:#36505a;line-height:1.6;max-width:820px}.tiprow a{margin-left:auto;font:14px/1.4 var(--mono);white-space:nowrap}
+details{border-block:1px solid var(--hair);margin-top:21px}summary{cursor:pointer;font-weight:600;padding:14px 0;color:var(--ocean)}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:8px 0 18px}.columns h3{font:400 24px/1.25 var(--serif);margin-bottom:5px}.columns p,.explain{line-height:1.6;color:#38505b}.explain{margin:12px 0 22px;max-width:880px}.data{border-collapse:collapse;width:100%;text-align:right;font:15px/1.3 var(--mono);font-variant-numeric:tabular-nums}.data td,.data th{padding:11px 14px;border-top:1px solid var(--hair)}.data th{font:600 14px/1.5 var(--sans)}.data :is(td,th):first-child{text-align:left;padding-left:0}
+.section{margin:54px 0}.section h2{font-size:clamp(33px,4vw,50px);line-height:1.1;letter-spacing:-.035em}.section-head{gap:17px;flex-wrap:wrap;align-items:end}.gridnote{color:#38505b;max-width:800px;margin:12px 0 22px}.matrix{width:100%;border-spacing:5px;table-layout:fixed;font:16px/1.3 var(--mono);font-variant-numeric:tabular-nums}.matrix th{font:600 15px var(--sans);text-align:left;padding:0 10px 0 0;width:25%}.matrix th span{display:block;margin-top:2px;font:13px var(--mono);color:#536971}.matrix td{text-align:center;border-radius:6px;padding:12px 4px}.matrix td:first-child{background:transparent}.matrix thead td{padding:0}.matrix td button{font:600 15px var(--mono);width:100%;padding:9px 0;border-radius:6px}.matrix td button[aria-pressed=true]{background:var(--ink);color:white}.matrix td button:hover{box-shadow:inset 0 0 0 2px var(--ink)}.matrix td.selected{outline:2px solid var(--ink);outline-offset:1px}.matrix tbody td{cursor:pointer}.summary{display:flex;gap:clamp(8px,3vw,40px);align-items:center;flex-wrap:wrap;background:#e7efeb;padding:16px 22px;border-radius:10px;margin-top:14px;font-variant-numeric:tabular-nums}.summary strong{font-weight:650}.summary .right{margin-left:auto}.summary b{font:600 19px var(--mono);color:var(--ocean)}.links{gap:12px 18px;flex-wrap:wrap;margin-top:15px;font-size:14px;font-weight:550}.end{padding:36px 0 0;border-top:1px solid var(--hair);margin-bottom:28px}.end .columns{grid-template-columns:1fr 1fr;gap:45px;margin-top:2px}.end .columns h3{font-size:29px}.end p{margin:9px 0 11px}.end a{font-weight:600;font-size:14px}.end .overline{margin-bottom:12px}footer{padding:20px 0 35px;border-top:1px solid var(--hair);font-size:14px;color:#42565c;gap:14px;flex-wrap:wrap}footer a{text-decoration:underline}.clip{position:absolute;width:1px;height:1px;clip-path:inset(100%);overflow:hidden}
+@media(max-width:960px){.card{padding:22px}.plotlayout{grid-template-columns:1fr 268px;gap:15px}.key{padding-left:16px}.metric{padding:10px 0}.modes button{font-size:13px}.navlinks{gap:16px}.xbar{align-items:start}.card h2{font-size:25px}.brand{font-size:12px}.summary .right{margin:0}}
+@media(max-width:800px){.mast{padding:30px 0 22px}.plotlayout{display:block;margin-top:5px}.key{padding:0;border:0;display:grid;grid-template-columns:repeat(3,1fr);margin:5px 0 15px;gap:12px}.metric{display:block;border:0;padding:0}.metric .num{display:block;margin-top:3px}.key .tag,.subval{display:none}.controls{gap:22px}.name{font-size:14px;gap:6px}.tiprow{display:block}.tiprow p{margin-bottom:8px}.columns{grid-template-columns:1fr;gap:16px}.data{font-size:13px}.data td,.data th{padding:9px 6px}.data th{font-size:13px}.card .modes{margin-top:3px}.brand i{display:none}.barhint{display:none}.end .columns{gap:22px}.matrix th{width:27%}.section{margin:40px 0}}
+@media(max-width:580px){body{font-size:15px}nav{height:57px}.brand{font-size:11px;gap:7px;letter-spacing:-.01em}.mark{width:22px;height:22px}.navlinks{gap:12px;font-size:13px}.navlinks a:last-child{padding:0;background:none;color:var(--ink)}.navlinks .ext{display:none}h1{font-size:clamp(35px,10.5vw,50px);line-height:1.08}h1 em{display:block}.subtitle{font-size:18px}.byline{font-size:13px;gap:5px}.mast{padding:22px 0 18px}.mast .bigrow{margin-top:9px;gap:5px}.card{border-radius:14px;padding:18px 15px}.card h2{font-size:23px}.xbar{gap:10px}.key{gap:9px;margin-top:9px}.name{display:block;font-size:12px;line-height:1.2;min-height:41px}.name svg{margin-bottom:5px}.metric .num{font-size:clamp(18px,5vw,24px);margin-top:0}.num.sci{font-size:clamp(13px,3.6vw,18px)}#chart{height:205px}#chart text{font-size:11px}.controls{display:block;padding-top:14px}.control-head label,.control-head output{font-size:14px}.control+.control{margin-top:8px}.ticklabels{display:none}.actions{gap:5px;margin-top:8px;font-size:12px}.actions button{padding:6px 7px}.actions .reset{padding:4px}.tiprow{font-size:14px}.end .columns{grid-template-columns:1fr}.section-head{gap:12px}.matrix{border-spacing:3px 5px;font-size:12px}.matrix th{font-size:12px;width:29%;padding:0;overflow-wrap:anywhere}.matrix th span{font-size:11px}.matrix td button{font-size:13px}.matrix td{padding:10px 0}.summary{font-size:13px;gap:6px 12px;padding:12px}.summary strong{width:100%}.summary b{font-size:16px}.data{font-size:12px}.data td,.data th{padding:8px 3px}.data th{font-size:12px}.data td:first-child{font-family:var(--sans);max-width:80px}footer{font-size:13px}.section h2{font-size:33px}.overline{font-size:11px}.links{gap:10px 15px}}
+@media(max-width:375px){.brand{font-size:10px}.navlinks{font-size:12px;gap:9px}.card{padding:17px 11px}.name{min-height:41px;font-size:11px}.actions{font-size:11px}.actions button{padding:6px 5px}.matrix{font-size:11px}.matrix th{font-size:11px}.matrix th span{font-size:10px}.controls input{height:28px}.byline{font-size:12px}.key{gap:3px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media print{.actions,.controls,nav,.modes{display:none}.card,.summary,.matrix{-webkit-print-color-adjust:exact;print-color-adjust:exact}.card,.section,.matrix{break-inside:avoid}}
+/* Keep the probability scale next to the chart title at wide widths. */
+@media(min-width:801px){.xbar{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:22px;align-items:center}.card h2{font-size:clamp(24px,2.07vw,29px);text-wrap:balance}.xbar .modes{margin-top:14px}}
+@media(max-width:580px){.card h2{text-wrap:balance}.matrix th span{line-height:1.15}}
+#metric{text-transform:none;letter-spacing:.07em}
+h1 em{padding-left:.055em}
+@media(max-width:580px){h1 em{padding-left:0}}
+
+</style>
+</head>
+<body>
+<nav aria-label="Publication">
+  <a class="brand" href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="12" height="12" rx="3" fill="#147b72"/><rect x="15" width="12" height="12" rx="3" fill="#eeb04a"/><rect y="15" width="12" height="12" rx="3" fill="#ec775f"/><rect x="15" y="15" width="12" height="12" rx="3" fill="#0b2331"/></svg>AAMAS 2027 <i>/ PROCEEDINGS</i></a>
+  <div class="navlinks"><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf">Paper <span class="ext">↗</span></a><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/supplement.pdf">Supplement <span class="ext">↗</span></a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates">GitHub <span class="ext">↗</span></a></div>
+</nav>
+<main>
+  <header class="mast">
+    <h1>Fast Evidence, <em>Slow Certificates</em></h1>
+    <div class="bigrow"><p class="subtitle">Feedback under Persistent Withholding</p><p class="byline"><a href="https://orcid.org/0009-0004-7084-0395">Yixi Chen</a> <span aria-hidden="true">·</span> The University of Hong Kong</p></div>
+  </header>
+  <noscript>JavaScript powers the interactive figures. <a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf">Read the paper and static figures</a>.</noscript>
+  <section id="deadline" aria-labelledby="question">
+    <div class="card">
+      <div class="xbar">
+        <div><div class="overline">01 &nbsp; / &nbsp; Four premises &nbsp; · &nbsp; No faults</div><h2 id="question">Should you collect four clues one by one or wait for all four together?</h2></div>
+        <div class="modes" role="group" aria-label="Probability scale">
+          <button id="complete" type="button" aria-pressed="true">Completion</button>
+          <button id="failure" type="button" aria-pressed="false">Failure (log)</button>
+        </div>
+      </div>
+      <div class="plotlayout">
+        <div class="plot">
+          <svg id="chart" role="img" aria-label="Completion probability by search effort"></svg>
+        </div>
+        <div class="key" id="legend"><div class="tag" id="metric"></div>
+          <div class="metric" style="--tint:var(--teal)">
+            <div><div class="name"><svg aria-hidden="true" width="26" height="12"><path d="M0 6H26" stroke="#6ce2c8" stroke-width="2.5"/><circle cx="13" cy="6" r="4" fill="#6ce2c8"/></svg>Joint search</div><div class="subval">All four at once</div></div>
+            <span class="num" id="n0">86.47%</span>
+          </div>
+          <div class="metric" style="--tint:var(--gold)">
+            <div><div class="name"><svg aria-hidden="true" width="26" height="12"><path d="M0 6H26" stroke="#ffd07d" stroke-width="2.5" stroke-dasharray="5,4"/><path d="M13 1L18 6L13 11L8 6Z" fill="#ffd07d"/></svg>Fixed switch</div><div class="subval" id="after">Joint until τ = 1</div></div>
+            <span class="num" id="n1">64.45%</span>
+          </div>
+          <div class="metric" style="--tint:var(--coral)">
+            <div><div class="name"><svg aria-hidden="true" width="26" height="12"><path d="M0 6H26" stroke="#ff917d" stroke-width="2.5" stroke-dasharray="2,4"/><rect x="9" y="2" width="8" height="8" fill="#ff917d"/></svg>Robust progress</div><div class="subval">One at a time</div></div>
+            <span class="num" id="n2">22.13%</span>
+          </div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="control">
+          <div class="control-head"><label for="time">Deadline <i>t</i></label><output id="timeOut" for="time">2.00</output></div>
+          <input type="range" id="time" min="0" max="8" step="0.01" value="2" aria-label="Deadline in units of search effort">
+          <div class="ticklabels" aria-hidden="true" id="timeTicks"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span></div>
+        </div>
+        <div class="control">
+          <div class="control-head"><label for="switch">Switch time τ</label><output id="switchOut" for="switch">1.00</output></div>
+          <input type="range" id="switch" min="0" max="8" step="0.05" value="1" aria-label="Initial effort on joint search">
+          <div class="ticklabels" aria-hidden="true"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="paper" type="button">Table 1 · t = 2</button>
+        <button id="cross" type="button">Jump to crossover ↗</button>
+        <button id="reset" type="button" class="reset">Reset</button>
+      </div>
+      <div role="status" class="clip" id="live"></div>
+    </div>
+    <div class="details">
+      <div class="tiprow"><p id="tip">In this interactive example, each action has a random wait. Focused actions average 1.2 arrivals per unit effort for one clue, whereas a broad action averages 1.0 for all four together. Try adjusting the deadline.</p><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf#page=5">Figure 2 · §6 ↗</a></div>
+      <details id="methods">
+        <summary>How the three policies work · exact costs and rates</summary>
+        <div class="columns"><div><h3>Joint search</h3><p>Wait exclusively for the rate-1.0 action that verifies all four premises in one arrival.</p></div><div><h3>Fixed switch</h3><p>Search jointly until time τ, then switch to collecting missing premises one by one.</p></div><div><h3>Robust progress</h3><p>Always pursue the fastest unverified single premise sequentially at rate 1.2 until all four arrive.</p></div></div>
+        <p class="explain">Setting τ = 0 gives pure robust progress. Any finite τ > 0 preserves the same tail exponent while lowering mean effort here, and when τ ≥ t the hybrid and joint strategies behave identically up to the deadline.</p>
+        <table class="data"><caption class="clip">Completion time T and effort at the current deadline</caption><thead><tr><th>Policy</th><th>Mean effort<br>E[T]</th><th>Restricted mean<br>E[min(T, t)]</th><th>Tail exponent</th></tr></thead><tbody id="costs"></tbody></table>
+        <div class="links" style="margin-bottom:20px"><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/supplement.pdf#page=6">Derivation · §2.2 ↗</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates/blob/main/analyses/data/hybrid.csv">54 published values ↗</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates/blob/main/reproduction/deadline.py">Python calculation ↗</a></div>
+      </details>
+    </div>
+  </section>
+  <section class="section" id="worlds" aria-labelledby="worldHeading">
+    <div class="section-head"><div><div class="overline">02 &nbsp; / &nbsp; 60 three-atom worlds</div><h2 id="worldHeading">When does feedback help?</h2></div>
+      <div class="modes" role="group" aria-label="Delivery rule"><button type="button" id="silent" aria-pressed="true">Silence</button><button type="button" id="selective" aria-pressed="false">Selective withholding</button></div></div>
+    <p class="gridnote">Compare mean completion-rate differences (robust progress minus exponent-optimal static search, in percentage points) across five query classes of 12 three-atom worlds each. Toggle between silence and selective withholding across budgets t = 0.5, 1, 2, 4, and 8.</p>
+    <table class="matrix" aria-label="Progress minus static completion by query and effort budget, in percentage points"><thead><tr id="budgets"><th scope="col">Budget <i>t</i></th></tr></thead><tbody id="families"></tbody></table>
+    <div class="summary" role="status" id="gridSummary"></div>
+    <div class="links"><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf#page=6">Table 2 · §7 ↗</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates/blob/main/analyses/data/grid_summary.csv">Summary CSV ↗</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates/blob/main/analyses/data/grid_worlds.csv">Per-world results ↗</a></div>
+  </section>
+  <section class="end" id="research">
+    <div class="columns">
+      <div><div class="overline">03 &nbsp; / &nbsp; Theory</div><h3>Persistent withholding</h3><p>A certificate is any set of verified evidence atoms sufficient to answer a query; a minimal one is a witness. In Figure 1, a AND (b OR c), supplying b and c adds evidence while withholding a blocks completion.</p><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf#page=3">Theorem 1 · §4 ↗</a></div>
+      <div><div class="overline">04 &nbsp; / &nbsp; Record queries</div><h3>Evidence across owners</h3><p>On partitioned SOCBED security logs queried with Qwen3-4B and Qwen3-8B, small-sample calibrated policies do not reliably beat static or greedy allocations on overlapping shards. Repartitioning conjunction tasks so every certificate spans at least two of three owners puts round-robin search ahead across all delivery conditions, even after uniform tie-breaking removes zero-completion stalls.</p><a href="https://chengxi271-commits.github.io/fast-evidence-slow-certificates/paper.pdf#page=7">SOCBED results · §8 ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><span>Yixi Chen &nbsp; · &nbsp; AAMAS 2027</span><div class="links" style="margin:0"><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates#reproduce">Reproduce</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates#citation">Cite</a><a href="https://github.com/chengxi271-commits/fast-evidence-slow-certificates/raw/refs/heads/main/docs/index.html" download="fast-evidence.html">Offline HTML ↓</a><a href="#deadline">Back to top ↑</a></div></footer>
+<script id="measurements" type="application/json">{"grid":{"silent/0.5":{"all":[60,32,23,5,0.3898094858752961],"alternatives":[12,6,4,2,0.2966863071644408],"conjunction":[12,12,0,0,0.8418470066143852],"disjunction":[12,0,12,0,0.0],"majority":[12,8,4,0,1.0491720269255498],"shared_premise":[12,6,3,3,-0.23865791132789507]},"silent/1":{"all":[60,33,23,4,1.3363374512110284],"alternatives":[12,7,4,1,0.8583644838214444],"conjunction":[12,12,0,0,2.9468075683575816],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,2.653197149048243],"shared_premise":[12,6,3,3,0.223318054827872]},"silent/2":{"all":[60,33,23,4,3.0275399158086724],"alternatives":[12,7,4,1,1.5159834383250435],"conjunction":[12,12,0,0,8.213171569718066],"disjunction":[12,0,12,0,2.7755575615628914e-15],"majority":[12,8,4,0,4.466535161393101],"shared_premise":[12,6,3,3,0.9420094096071511]},"silent/4":{"all":[60,33,23,4,4.061183853591406],"alternatives":[12,7,4,1,1.3190340259822833],"conjunction":[12,12,0,0,14.333899026583733],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,3.7915233508350714],"shared_premise":[12,6,3,3,0.8614628645559425]},"silent/8":{"all":[60,34,23,3,2.648843495521775],"alternatives":[12,8,4,0,0.393130483477148],"conjunction":[12,12,0,0,11.475965137775377],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,1.1050259095179926],"shared_premise":[12,6,3,3,0.2700959468383557]},"selective/0.5":{"all":[60,32,23,5,0.3935377645044808],"alternatives":[12,6,4,2,0.3034766654744725],"conjunction":[12,12,0,0,0.848649569412017],"disjunction":[12,0,12,0,0.0],"majority":[12,8,4,0,1.0205466969916255],"shared_premise":[12,6,3,3,-0.20498410935571124]},"selective/1":{"all":[60,33,23,4,1.3414313335869832],"alternatives":[12,7,4,1,0.8746784723614898],"conjunction":[12,12,0,0,2.998012044064599],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,2.5559975334317317],"shared_premise":[12,6,3,3,0.27846861807709433]},"selective/2":{"all":[60,33,23,4,2.9966585646434263],"alternatives":[12,7,4,1,1.536357674341813],"conjunction":[12,12,0,0,8.349813622269119],"disjunction":[12,0,12,0,2.7755575615628914e-15],"majority":[12,8,4,0,4.200817720165514],"shared_premise":[12,6,3,3,0.8963038064406839]},"selective/4":{"all":[60,33,23,4,3.8093766707609786],"alternatives":[12,7,4,1,1.2805265271213506],"conjunction":[12,12,0,0,13.982358647050095],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,3.3488560434513017],"shared_premise":[12,6,3,3,0.43514213618214465]},"selective/8":{"all":[60,33,23,4,2.125683385750517],"alternatives":[12,7,4,1,0.33440115237601176],"conjunction":[12,12,0,0,9.62668932232675],"disjunction":[12,0,12,0,9.25185853854297e-16],"majority":[12,8,4,0,0.844702419364235],"shared_premise":[12,6,3,3,-0.17737596531441358]}},"cross":53.78513249631512,"failure":4.3793912711570966e-24}</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('measurements').textContent);
+const notes = {short: "In this interactive example, each action has a random wait. Focused actions average 1.2 arrivals per unit effort for one clue, whereas a broad action averages 1.0 for all four together. Try adjusting the deadline.", long: "Finishing four separate waits before a short deadline is rare, even when each wait is slightly shorter. On a logarithmic scale, sequential search catches all-at-once search only at t ≈ 53.785, where failure drops to 4.38 × 10⁻²⁴ in this construction."};
+const colours = ['#6ce2c8', '#ffd07d', '#ff917d'];
+const names = ['Joint search', 'Fixed switch', 'Robust progress'];
+let time = 2, tau = 1, long = false;
+let gridBudget = 2, mode = 'silent';
+const xMax = () => long ? 64 : 8;
+const pretty = x => Number(x.toFixed(5)).toString();
+const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x));
+
+// Joint search ends at the first hit or at s. Conditional on no hit,
+// the four remaining waits are independent exponentials of rate 1.2.
+function measure(t,s){
+  const a = Math.min(t,s), x=1.2*(t-a);
+  const logS = Math.min(0, -a-x+Math.log1p(x*(1+x*(0.5+x/6))));
+  const r = -Math.expm1(-a)+Math.exp(-a)*(4-Math.exp(-x)*(4+x*(3+x*(1+x/6))))/1.2;
+  return {done:Math.max(0,-Math.expm1(logS)), survival:Math.exp(logS), logS,
+          restricted:clamp(r,0,t), mean:1+Math.exp(-s)*(4/1.2-1), exponent:s===Infinity?1:1.2};
+}
+const switches = () => [Infinity,tau,0];
+const svg = el('chart');
+const NS = 'http://www.w3.org/2000/svg';
+function draw(type,atts,label){
+  const node=document.createElementNS(NS,type);
+  for(const [attr,value] of Object.entries(atts))node.setAttribute(attr,value);
+  if(label!==undefined)node.textContent=label;
+  svg.appendChild(node);
+  return node;
+}
+const lab=(x,y,value,anchor='middle')=>draw('text',{x,y,'text-anchor':anchor},value);
+const line=(x1,y1,x2,y2,stroke,dash='')=>draw('line',{x1,y1,x2,y2,stroke,'stroke-dasharray':dash});
+const smallPower=n=>String(n).split('').map(c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[Number(c)]).join('');
+let bounds;
+function plot(){
+  const w=svg.clientWidth, h=svg.clientHeight;
+  if(w<1||h<1)return;
+  const left=w<420?44:58, right=w-19, top=32, bottom=h-43;
+  bounds=[left,right];
+  const X=x=>left+(right-left)*x/xMax();
+  const Y=q=>top+(bottom-top)*(long?-q.logS/Math.LN10/30:1-q.done);
+  svg.replaceChildren();
+  svg.setAttribute('viewBox','0 0 '+w+' '+h);
+  const ys=long?[0,-6,-12,-18,-24,-30]:[100,75,50,25,0];
+  ys.forEach((v,i)=>{
+    const y=top+i*(bottom-top)/(ys.length-1);
+    line(left,y,right,y,'#2a4655');
+    lab(left-9,y+4,long?'10'+smallPower(v):v+'%','end');
+  });
+  const step=w<465?xMax()/4:xMax()/8;
+  for(let b=0;b<=xMax();b+=step){
+    const x=X(b);
+    line(x,top,x,bottom,'#1d3a49');
+    lab(x,bottom+19,String(b));
+  }
+  lab((left+right)/2,h-3,'Search effort');
+  const choices=switches();
+  const px=X(time);
+  line(px,top-6,px,bottom,'#c5d8df','3 4');
+  const labelWidth=w<450?78:95, labelMid=clamp(px,left+labelWidth/2-6,right-labelWidth/2+6);
+  if(tau>0 && tau<xMax() && Math.abs(X(tau)-px)>2){
+    line(X(tau),top,X(tau),bottom,'#a89061','2 4');
+    if(Math.abs(labelMid-X(tau))>labelWidth/2+10)lab(X(tau),top-12,'τ').style.fill=colours[1];
+  }
+  const ticks=Array.from({length:321},(_,i)=>i*xMax()/320).concat([tau,time]).sort((a,b)=>a-b);
+  choices.forEach((s,i)=>{
+    const pts=ticks.map(t=>X(t).toFixed(2)+' '+Y(measure(t,s)).toFixed(2));
+    draw('path',{d:'M'+pts.join('L'),stroke:colours[i],'stroke-linecap':'round','stroke-linejoin':'round',
+      'stroke-dasharray':['none','9 6','2 5'][i],'stroke-width':i===0?3.1:2.9,fill:'none'});
+  });
+  choices.forEach((s,i)=>{
+    const y=Y(measure(time,s));
+    if(i===0)draw('circle',{cx:px,cy:y,r:6,fill:colours[i],stroke:'#0b2331','stroke-width':1.5});
+    else draw('rect',{x:px-4.6,y:y-4.6,width:9.2,height:9.2,rx:1,transform:'rotate('+(i===1?45:0)+' '+px+' '+y+')',
+                       fill:colours[i],stroke:'#0b2331','stroke-width':1.5});
+  });
+  const marker='t = '+(Math.abs(time-data.cross)<1e-8?'53.785':time.toFixed(2));
+  const boxWidth=labelWidth, mid=labelMid;
+  draw('rect',{x:mid-boxWidth/2,y:2,width:boxWidth,height:22,rx:5,fill:'#dcf1ed'});
+  lab(mid,17,marker).setAttribute('data-t','');
+}
+function ballpark(q){
+  if(!long)return (100*q.done).toFixed(2)+'%';
+  const [c,e]=q.survival.toExponential(2).split('e');
+  if(Number(e)>-3)return q.survival.toPrecision(3);
+  return c+'×10<sup>'+Number(e).toString().replace('-','−')+'</sup>';
+}
+function adjusted(){
+  el('time').max=xMax();
+  el('time').step=long?'0.001':'0.01';
+  el('time').value=time;
+  el('switch').value=tau;
+  el('timeOut').textContent=long?time.toFixed(3):time.toFixed(2);
+  el('switchOut').textContent=tau.toFixed(2);
+  for(const id of ['time','switch']){
+    const r=el(id);
+    r.style.setProperty('--part',(100*Number(r.value)/Number(r.max))+'%');
+  }
+  el('after').textContent=tau===0?'No joint phase':'Joint until τ = '+pretty(tau);
+  el('metric').textContent=(long?'Failure':'Completion')+' at t = '+pretty(time);
+  const metrics=switches().map(s=>measure(time,s));
+  metrics.forEach((q,i)=>{
+    const n=el('n'+i);
+    n.innerHTML=ballpark(q);n.classList.toggle('sci',long);
+  });
+  el('costs').innerHTML=metrics.map((q,i)=>'<tr><td>'+names[i]+'</td><td>'+q.mean.toFixed(4)+'</td><td>'+q.restricted.toFixed(4)+'</td><td>'+q.exponent.toFixed(1)+'</td></tr>').join('');
+  const message=(long?'Probability of remaining incomplete':'Completion probability')+' at effort '+pretty(time)+'. '+metrics.map((q,i)=>names[i]+' '+(long?q.survival.toPrecision(3):(100*q.done).toFixed(2)+'%')).join(', ');
+  svg.setAttribute('aria-label',message);
+  el('live').textContent=message;
+  plot();
+}
+function changeMode(flag,value){
+  long=flag;
+  time=clamp(value,0,xMax());
+  el('timeTicks').innerHTML=[0,1,2,3,4].map(v=>'<span>'+v*xMax()/4+'</span>').join('');
+  el('complete').setAttribute('aria-pressed',String(!long));
+  el('failure').setAttribute('aria-pressed',String(long));
+  el('tip').textContent=long?notes.long:notes.short;
+  adjusted();
+}
+el('time').oninput=e=>{time=Number(e.target.value);adjusted()};
+el('switch').oninput=e=>{tau=Number(e.target.value);adjusted()};
+el('complete').onclick=()=>changeMode(false,time>8?2:time);
+el('failure').onclick=()=>changeMode(true,time);
+el('paper').onclick=()=>{tau=1;changeMode(false,2)};
+el('cross').onclick=()=>changeMode(true,data.cross);
+el('reset').onclick=()=>{tau=1;changeMode(false,2)};
+function readPoint(ev){
+  const [x0,x1]=bounds;
+  const x=ev.clientX-svg.getBoundingClientRect().left;
+  const t=clamp((x-x0)/(x1-x0),0,1)*xMax();
+  time=Number(t.toFixed(long?3:2));
+  adjusted();
+}
+svg.onpointerdown=e=>{if(e.button!==0)return;svg.setPointerCapture(e.pointerId);readPoint(e)};
+svg.onpointermove=e=>{if(svg.hasPointerCapture(e.pointerId))readPoint(e)};
+if(window.ResizeObserver)new ResizeObserver(plot).observe(svg);
+else window.addEventListener('resize',plot);
+
+const families=[['conjunction','Conjunction','a ∧ b ∧ c'],['disjunction','Disjunction','a ∨ b ∨ c'],
+  ['majority','Majority','2 of 3'],['alternatives','Alternatives','a ∨ (b ∧ c)'],['shared_premise','Shared premise','a ∧ (b ∨ c)']];
+const budgets=[0.5,1,2,4,8];
+function delta(x){
+  return (x>0.0001?'+':(x<-.0001?'−':''))+Math.abs(x).toFixed(2);
+}
+function showGrid(){
+  const all=data.grid[mode+'/'+gridBudget].all;
+  el('gridSummary').innerHTML='<strong>t = '+gridBudget+' · '+all[0]+' worlds</strong><span><b>'+all[1]+'</b> wins</span><span><b>'+all[2]+'</b> ties</span><span><b>'+all[3]+'</b> losses</span><span class="right">Mean <b>'+delta(all[4])+' pp</b></span>';
+  for(const b of budgets)el('choose'+b).setAttribute('aria-pressed',String(gridBudget===b));
+  for(const m of ['silent','selective'])el(m).setAttribute('aria-pressed',String(mode===m));
+  el('families').replaceChildren();
+  for(const [id,name,expression] of families){
+    const tr=document.createElement('tr');
+    tr.innerHTML='<th scope="row">'+name+'<span>'+expression+'</span></th>';
+    for(const b of budgets){
+      const cell=document.createElement('td'),row=data.grid[mode+'/'+b][id],v=row[4];
+      cell.textContent=delta(v);
+      cell.title=name+' · t = '+b+' · '+row[1]+' wins, '+row[2]+' ties, '+row[3]+' losses';
+      cell.className=gridBudget===b?'selected':'';
+      const tone=v<0?[250,190,167]:[14,109,101],k=Math.min(1,Math.abs(v)/14.33);
+      cell.style.background='rgb('+tone.map((a,i)=>Math.round((v<0?[253,232,221]:[235,240,236])[i]*(1-k)+a*k)).join(',')+')';
+      cell.style.color=v>=8.6?'#fff':'#0b2331';
+      cell.onclick=()=>{gridBudget=b;showGrid()};
+      tr.appendChild(cell);
+    }
+    el('families').appendChild(tr);
+  }
+}
+for(const b of budgets){
+  const cell=document.createElement('td'),btn=document.createElement('button');
+  btn.type='button';btn.textContent=b;btn.id='choose'+b;btn.setAttribute('aria-label','Report budget '+b);
+  btn.onclick=()=>{gridBudget=b;showGrid()};cell.appendChild(btn);el('budgets').appendChild(cell);
+}
+for(const m of ['silent','selective'])el(m).onclick=()=>{mode=m;showGrid()};
+showGrid();changeMode(false,2);
+function openCrossover(){if(location.hash==='#crossover'){changeMode(true,data.cross);el('deadline').scrollIntoView({block:'start'});}}
+window.addEventListener('hashchange',openCrossover);
+openCrossover();
+
+</script>
+</body>
+</html>
