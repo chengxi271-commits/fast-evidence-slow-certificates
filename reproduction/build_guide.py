@@ -3,6 +3,7 @@ import csv
 import html
 import json
 import math
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from pathlib import Path
 
 from deadline import metrics
@@ -117,6 +118,13 @@ def main():
         cross=rows('crossing.csv')[0]
         values = dict(grid=grid(), cross=float(cross['t']), failure=float(cross['failure']))
         page.write_text(before+tag+json.dumps(values, separators=(',',':'))+'</script>'+after,encoding='utf-8',newline='\n')
+
+        # The ZIP gives GitHub readers a download rather than raw HTML text.
+        with ZipFile(SITE / 'offline.zip', 'w') as archive:
+            entry = ZipInfo("index.html")
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            archive.writestr(entry, page.read_bytes(), compress_type=ZIP_DEFLATED)
 
 
 if __name__ == '__main__':

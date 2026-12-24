@@ -1,6 +1,7 @@
 """Check the self-contained demo against the paper's archived tables."""
 import json
 import math
+from zipfile import ZipFile
 
 from build_guide import ROOT, SITE, art, grid, rows
 from deadline import metrics
@@ -18,6 +19,9 @@ def check():
                 raise ValueError((row["budget"], row["switch"], name, expected, actual))
 
     text = (SITE / "index.html").read_text(encoding="utf-8")
+    with ZipFile(SITE / 'offline.zip') as archive:
+        if archive.namelist() != ["index.html"] or archive.read("index.html") != (SITE / "index.html").read_bytes():
+            raise ValueError("Out-of-date offline demo")
     pos = '<script id="measurements" type="application/json">'
     data = json.loads(text.split(pos)[1].split("</script>")[0])
     if grid() != data["grid"]:

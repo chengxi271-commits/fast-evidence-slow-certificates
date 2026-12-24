@@ -36,7 +36,7 @@ Setting τ = 0 gives pure robust progress. Any finite τ > 0 preserves the same 
 
 ## Read the paper
 
-[Paper · 9 pages](paper.pdf) · [Supplement · 17 pages](supplement.pdf) · [Offline demo](https://github.com/chengxi271-commits/fast-evidence-slow-certificates/raw/refs/heads/main/docs/index.html) · [Reproduce](#reproduce) · [Cite](#citation)
+[Paper · 9 pages](paper.pdf) · [Supplement · 17 pages](supplement.pdf) · [Offline demo · ZIP](https://chengxi271-commits.github.io/fast-evidence-slow-certificates/offline.zip) · [Reproduce](#reproduce) · [Cite](#citation)
 
 ### Persistent withholding
 
@@ -133,7 +133,7 @@ python reproduction/check_guide.py
 
 ## Citation
 
-[Download BibTeX](docs/cite.bib) · [CITATION.cff](CITATION.cff)
+[Download BibTeX]({site}cite.bib) · [CITATION.cff](CITATION.cff)
 
 ```bibtex
 @inproceedings{chen2027fast,
