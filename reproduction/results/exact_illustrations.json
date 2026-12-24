@@ -1,0 +1,2842 @@
+{
+  "kind": "exact_constructed_model_illustrations_not_llm_results",
+  "created_at": "2026-09-21T12:44:20.714109+00:00",
+  "scope": "Selected static adversary strategies, not exhaustive arbitrary adaptive Byzantine behavior.",
+  "numerics": "Matrix exponential for stationary policies; solve_ivp HJB for the no-fault oracle.",
+  "cases": 4,
+  "rows": [
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9764321392074391,
+      "worst_completion": 0.023567860792560902,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4959066165169995,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.9196455021149866,
+      "worst_completion": 0.08035449788501337,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9709378151061524,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.7632370999494575,
+      "worst_completion": 0.23676290005054246,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.8148929929780384,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.4577108250086507,
+      "worst_completion": 0.5422891749913493,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.022642348139844,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.1341389524517715,
+      "worst_completion": 0.8658610475482285,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 4.090341217653938,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.009632590886519934,
+      "worst_completion": 0.9903674091134801,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 4.471067263688726,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9660418777615752,
+      "worst_completion": 0.03395812223842476,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.4940420154258805,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8884637617793446,
+      "worst_completion": 0.11153623822065539,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 0.9588625990618591,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.6924209573664727,
+      "worst_completion": 0.3075790426335273,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.7506404839644139,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.36325842800508334,
+      "worst_completion": 0.6367415719949167,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.781346811196302,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.08652645631019572,
+      "worst_completion": 0.9134735436898043,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 3.556445529115735,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.005161793024941637,
+      "worst_completion": 0.9948382069750583,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 3.784847168278851,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9553750807650524,
+      "worst_completion": 0.0446249192349476,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4921404129917376,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8556951983876533,
+      "worst_completion": 0.1443048016123467,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9463315238696317,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.6150599889366959,
+      "worst_completion": 0.3849400110633041,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.6820143094213662,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.25477265448359987,
+      "worst_completion": 0.7452273455164001,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.5136158414403953,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.030577016627598916,
+      "worst_completion": 0.9694229833724011,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.946892550067854,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.00027193951333426313,
+      "worst_completion": 0.9997280604866657,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9995571270782837,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.936532612296101,
+      "worst_completion": 0.06346738770389904,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.48867042184321513,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8044924747548914,
+      "worst_completion": 0.19550752524510862,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9253818466962206,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.5201208478739541,
+      "worst_completion": 0.4798791521260459,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.5844834449524552,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.17181907589093615,
+      "worst_completion": 0.8281809241090639,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.223955747274861,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.013812924725689296,
+      "worst_completion": 0.9861870752743107,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.478945150283563,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 6.970223307937254e-05,
+      "worst_completion": 0.9999302977669207,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.4998953341152057,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9553750807650524,
+      "worst_completion": 0.0446249192349476,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4921404129917376,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8556951983876533,
+      "worst_completion": 0.1443048016123467,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9463315238696318,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.6150599889366959,
+      "worst_completion": 0.3849400110633041,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.682014309421366,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.25477265448359987,
+      "worst_completion": 0.7452273455164001,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.513615841440395,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.030577016627599127,
+      "worst_completion": 0.9694229833724008,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9468925500678536,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.0002719395133342652,
+      "worst_completion": 0.9997280604866657,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9995571270782837,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.936532612296101,
+      "worst_completion": 0.06346738770389904,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.48867042184321535,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8044924747548916,
+      "worst_completion": 0.1955075252451084,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 0.9253818466962207,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.5201208478739545,
+      "worst_completion": 0.4798791521260455,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 1.5844834449524556,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.17181907589093626,
+      "worst_completion": 0.8281809241090637,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.223955747274861,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.013812924725689298,
+      "worst_completion": 0.9861870752743107,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.478945150283563,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 6.970223307937253e-05,
+      "worst_completion": 0.9999302977669207,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.4998953341152057,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9553750807650525,
+      "worst_completion": 0.04462491923494749,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4921404129917376,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8556951983876535,
+      "worst_completion": 0.1443048016123465,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9463315238696318,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.6150599889366961,
+      "worst_completion": 0.3849400110633039,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.6820143094213666,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.25477265448359987,
+      "worst_completion": 0.7452273455164001,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.5136158414403953,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.030723316644048405,
+      "worst_completion": 0.9692766833559516,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9468925500678544,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.00027193951333426313,
+      "worst_completion": 0.9997280604866657,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9995571270782837,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.936532612296101,
+      "worst_completion": 0.06346738770389904,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.48867042184321513,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8044924747548915,
+      "worst_completion": 0.1955075252451085,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 0.9253818466962206,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.5201208478739541,
+      "worst_completion": 0.4798791521260459,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.5844834449524552,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.17181907589093615,
+      "worst_completion": 0.8281809241090639,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.223955747274861,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.013812924725689296,
+      "worst_completion": 0.9861870752743107,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.478945150283563,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k2",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 6.970223307937254e-05,
+      "worst_completion": 0.9999302977669207,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 2.4998953341152057,
+      "theorem_optimal_static_exponent": 0.3333333333333333,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9999591308854391,
+      "worst_completion": 4.086911456091524e-05,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4999957982167402,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.9994445559376627,
+      "worst_completion": 0.000555444062337318,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.99988259380129,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.9935431546696479,
+      "worst_completion": 0.006456845330352068,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.9971168666177677,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.9439433291596567,
+      "worst_completion": 0.05605667084034327,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.9442805402421737,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.7059224506872033,
+      "worst_completion": 0.2940775493127967,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 7.285087621113859,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.2502846463386846,
+      "worst_completion": 0.7497153536613155,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 10.916651533170223,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9998702830430803,
+      "worst_completion": 0.00012971695691965657,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 0.4999865250035686,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.9983384598595407,
+      "worst_completion": 0.0016615401404592722,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9996415088963299,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.9827321690920441,
+      "worst_completion": 0.017267830907955917,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.9919724774414214,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.8770986731541576,
+      "worst_completion": 0.12290132684584243,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 3.8681112946476373,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.5239433012958994,
+      "worst_completion": 0.4760566987041006,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 6.679246613699464,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.11968172319598001,
+      "worst_completion": 0.88031827680402,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 8.916798990053504,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9996054085782491,
+      "worst_completion": 0.00039459142175091166,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4999587364289693,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.9951418233100858,
+      "worst_completion": 0.004858176689914173,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.998936951645493,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.9535056971346654,
+      "worst_completion": 0.046494302865334625,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.977702929493355,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.716771310028948,
+      "worst_completion": 0.283228689971052,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.6787380369271485,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.21850853107910226,
+      "worst_completion": 0.7814914689208977,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.450883036193881,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.0062260034980292965,
+      "worst_completion": 0.9937739965019707,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.965648233462028,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.998792929185149,
+      "worst_completion": 0.0012070708148510523,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 0.4998716349076638,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.9864817728795033,
+      "worst_completion": 0.013518227120496662,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9969404142378119,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.8916997002404389,
+      "worst_completion": 0.10830029975956112,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 1.9444329005098275,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.5206959052493123,
+      "worst_completion": 0.4793040947506877,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 3.370959003240083,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.07909577744992421,
+      "worst_completion": 0.9209042225500758,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 4.36485129827228,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.0005840805132247726,
+      "worst_completion": 0.9994159194867752,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 4.499542948252035,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9996054085782493,
+      "worst_completion": 0.0003945914217506896,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.49995873642896965,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.9951418233100857,
+      "worst_completion": 0.004858176689914284,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9989369516454923,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.9535056971346658,
+      "worst_completion": 0.04649430286533418,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.9777029294933546,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.7214269441774828,
+      "worst_completion": 0.27857305582251723,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.6787380369271485,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.22131084354439676,
+      "worst_completion": 0.7786891564556032,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.466064493274789,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.0063127376762050465,
+      "worst_completion": 0.993687262323795,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.987691067996444,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9987929291851486,
+      "worst_completion": 0.0012070708148513853,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.49987163490766423,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.9864817728795037,
+      "worst_completion": 0.013518227120496329,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 0.9969404142378121,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.8916997002404388,
+      "worst_completion": 0.10830029975956124,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 1.9444329005098275,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.5206959052493125,
+      "worst_completion": 0.47930409475068747,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 3.370959003240083,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.0786934051364621,
+      "worst_completion": 0.9213065948635379,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 4.36485129827228,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.0005832063092244027,
+      "worst_completion": 0.9994167936907756,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 4.499106847302685,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.999605408578249,
+      "worst_completion": 0.0003945914217510227,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4999587364289693,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.995141823310086,
+      "worst_completion": 0.004858176689913951,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.998936951645493,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.9535056971346657,
+      "worst_completion": 0.04649430286533429,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.9777029294933552,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.7237157544733926,
+      "worst_completion": 0.27628424552660735,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.6787380369271494,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.22151090242823582,
+      "worst_completion": 0.7784890975717642,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.473528025452171,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.006289821627907083,
+      "worst_completion": 0.993710178372093,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.994755444965537,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9987929291851491,
+      "worst_completion": 0.0012070708148509413,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.4998716349076639,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.9864817728795036,
+      "worst_completion": 0.01351822712049644,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 4,
+      "restricted_mean_at_that_scenario": 0.9969404142378119,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.8916997002404385,
+      "worst_completion": 0.10830029975956146,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 1.9444329005098273,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.5206959052493122,
+      "worst_completion": 0.4793040947506878,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.370959003240082,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.07909577744992423,
+      "worst_completion": 0.9209042225500758,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 2,
+      "restricted_mean_at_that_scenario": 4.364851298272279,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "homogeneous_k4",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.0005840805132247731,
+      "worst_completion": 0.9994159194867752,
+      "fixed_faults": [
+        0
+      ],
+      "suppressed_blocker": 8,
+      "restricted_mean_at_that_scenario": 4.499542948252034,
+      "theorem_optimal_static_exponent": 0.16666666666666663,
+      "theorem_optimal_adaptive_exponent": 0.6666666666666667
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.6065306597126334,
+      "worst_completion": 0.3934693402873666,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.3934693402873665,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.36787944117144233,
+      "worst_completion": 0.6321205588285577,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.6321205588285577,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.13533528323661315,
+      "worst_completion": 0.8646647167633869,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.8646647167633869,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.01831563888873418,
+      "worst_completion": 0.9816843611112658,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9816843611112657,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.00033546262790251185,
+      "worst_completion": 0.9996645373720975,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9996645373720974,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 1.1253517471925912e-07,
+      "worst_completion": 0.9999998874648253,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9999998874648252,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.6065306597126334,
+      "worst_completion": 0.3934693402873666,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.3934693402873665,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.36787944117144233,
+      "worst_completion": 0.6321205588285577,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.6321205588285577,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.13533528323661315,
+      "worst_completion": 0.8646647167633869,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.8646647167633869,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.01831563888873418,
+      "worst_completion": 0.9816843611112658,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9816843611112657,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.00033546262790251185,
+      "worst_completion": 0.9996645373720975,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9996645373720974,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 1.1253517471925912e-07,
+      "worst_completion": 0.9999998874648253,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9999998874648252,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.8983231554547072,
+      "worst_completion": 0.1016768445452928,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.47475785121303266,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.7900350513724668,
+      "worst_completion": 0.20996494862753323,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.897189001762276,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.5579616217247424,
+      "worst_completion": 0.4420383782752576,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.5716551595707642,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.1961071236206744,
+      "worst_completion": 0.8038928763793256,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.2877469955815277,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.010382626917310836,
+      "worst_completion": 0.9896173730826892,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.556605138986494,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 7.4535722018242015e-06,
+      "worst_completion": 0.9999925464277982,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.5688014985111605,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.8983231554547072,
+      "worst_completion": 0.1016768445452928,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.47475785121303266,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.7900350513724668,
+      "worst_completion": 0.20996494862753323,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.897189001762276,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.5579616217247424,
+      "worst_completion": 0.4420383782752576,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.5716551595707642,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.1961071236206744,
+      "worst_completion": 0.8038928763793256,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.2877469955815277,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.010382626917310836,
+      "worst_completion": 0.9896173730826892,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.556605138986494,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 7.4535722018242015e-06,
+      "worst_completion": 0.9999925464277982,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.5688014985111605,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9966419311467521,
+      "worst_completion": 0.003358068853247853,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.49963591896784343,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.9662310318143441,
+      "worst_completion": 0.03376896818565589,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9920503260691489,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.778722911036317,
+      "worst_completion": 0.22127708896368303,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.877007789860631,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.29422991649656405,
+      "worst_completion": 0.705770083503436,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.9227238205675605,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.013825873352296944,
+      "worst_completion": 0.9861741266477031,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.3179580071000894,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 6.349430183893604e-06,
+      "worst_completion": 0.9999936505698162,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.3333271792926267,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9966419311467521,
+      "worst_completion": 0.003358068853247853,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.49963591896784343,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.9662310318143441,
+      "worst_completion": 0.03376896818565589,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9920503260691489,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.778722911036317,
+      "worst_completion": 0.22127708896368303,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.877007789860631,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.29422991649656405,
+      "worst_completion": 0.705770083503436,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.9227238205675605,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.013825873352296944,
+      "worst_completion": 0.9861741266477031,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.3179580071000894,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 6.349430183893604e-06,
+      "worst_completion": 0.9999936505698162,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.3333271792926267,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.6065306597126334,
+      "worst_completion": 0.3934693402873666,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.3934693402873665,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.36787944117144233,
+      "worst_completion": 0.6321205588285577,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.6321205588285577,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.13533528323661315,
+      "worst_completion": 0.8646647167633869,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.8646647167633869,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.01831563888873418,
+      "worst_completion": 0.9816843611112658,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9816843611112657,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.00033546262790251185,
+      "worst_completion": 0.9996645373720975,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9996645373720974,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 1.1253517471925912e-07,
+      "worst_completion": 0.9999998874648253,
+      "fixed_faults": [],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9999998874648252,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.6065306597126334,
+      "worst_completion": 0.3934693402873666,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.3934693402873665,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.36787944117144233,
+      "worst_completion": 0.6321205588285577,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.6321205588285577,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.13533528323661315,
+      "worst_completion": 0.8646647167633869,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.8646647167633869,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.01831563888873418,
+      "worst_completion": 0.9816843611112658,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9816843611112657,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.00033546262790251185,
+      "worst_completion": 0.9996645373720975,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9996645373720974,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 1.1253517471925912e-07,
+      "worst_completion": 0.9999998874648253,
+      "fixed_faults": [],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9999998874648252,
+      "theorem_optimal_static_exponent": 1.0,
+      "theorem_optimal_adaptive_exponent": 1.2
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 0.5,
+      "worst_survival": 0.6065306597508452,
+      "worst_completion": 0.3934693402491548
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 1.0,
+      "worst_survival": 0.36787944119022115,
+      "worst_completion": 0.6321205588097789
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 2.0,
+      "worst_survival": 0.1353352832530986,
+      "worst_completion": 0.8646647167469014
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 4.0,
+      "worst_survival": 0.018315638898827452,
+      "worst_completion": 0.9816843611011725
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 8.0,
+      "worst_survival": 0.00033546263035758316,
+      "worst_completion": 0.9996645373696424
+    },
+    {
+      "case": "deadline_reversal",
+      "method": "finite_horizon_oracle_no_faults",
+      "behavior": "none",
+      "budget": 16.0,
+      "worst_survival": 1.1253697134955962e-07,
+      "worst_completion": 0.9999998874630287
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.94784938296732,
+      "worst_completion": 0.05215061703267998,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4879473058117001,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8779354970269798,
+      "worst_completion": 0.12206450297302018,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9449125750506047,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.7188510180729275,
+      "worst_completion": 0.2811489819270725,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.7440821805452165,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.4326742564233366,
+      "worst_completion": 0.5673257435766634,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.8814358149883366,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.13031487636106837,
+      "worst_completion": 0.8696851236389316,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.9018663140562055,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.009634544264588703,
+      "worst_completion": 0.9903654557354113,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 4.276064337009079,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9424180387187321,
+      "worst_completion": 0.05758196128126791,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.48698094300529193,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8611051212293183,
+      "worst_completion": 0.13889487877068174,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9385069315448549,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.6782545674198196,
+      "worst_completion": 0.3217454325801804,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.7085242273118666,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.372495844264918,
+      "worst_completion": 0.627504155735082,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.7384146411329566,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.0947786332324975,
+      "worst_completion": 0.9052213667675025,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.557587081808556,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "static",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.005676004595470343,
+      "worst_completion": 0.9943239954045296,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.810162683279051,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.95468882744102,
+      "worst_completion": 0.045311172558979984,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.48933150606960535,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8972896711153426,
+      "worst_completion": 0.10271032888465736,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9526885559872192,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.768202415639636,
+      "worst_completion": 0.23179758436036402,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.7861250499757213,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.5266368799553414,
+      "worst_completion": 0.47336312004465864,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.072191883082166,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.22878434230840372,
+      "worst_completion": 0.7712156576915963,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 4.5052195542033555,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.044303225771868446,
+      "worst_completion": 0.9556967742281316,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 5.398232156635655,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9518254081331549,
+      "worst_completion": 0.04817459186684514,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.4888196354314395,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.888581578011776,
+      "worst_completion": 0.11141842198822405,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9493402723274733,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.7480300540946213,
+      "worst_completion": 0.2519699459053787,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.7680303646329485,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.49937077239208516,
+      "worst_completion": 0.5006292276079148,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.003165929618137,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.21595621834972922,
+      "worst_completion": 0.7840437816502708,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 4.353435372291111,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "remaining_uniform",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.043508684054931974,
+      "worst_completion": 0.956491315945068,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 5.209517934663187,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9370556999122511,
+      "worst_completion": 0.06294430008774887,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4850283340291372,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8588349063680264,
+      "worst_completion": 0.1411650936319736,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9345036723647941,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.6818000738253768,
+      "worst_completion": 0.3181999261746232,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.7058067952728908,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.365387152713473,
+      "worst_completion": 0.634612847286527,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.7352696801086274,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.0741445816378932,
+      "worst_completion": 0.9258554183621068,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.484960953401428,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.0018531480561933228,
+      "worst_completion": 0.9981468519438067,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.645894784194141,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9370556999122511,
+      "worst_completion": 0.06294430008774887,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.4850283340291372,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8588349063680264,
+      "worst_completion": 0.1411650936319736,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.9345036723647941,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.6818000738253768,
+      "worst_completion": 0.3181999261746232,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.7058067952728908,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.365387152713473,
+      "worst_completion": 0.634612847286527,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.7352696801086274,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.0741445816378932,
+      "worst_completion": 0.9258554183621068,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.484960953401428,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "progress",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.0018531480561933228,
+      "worst_completion": 0.9981468519438067,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 3.645894784194141,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 0.5,
+      "worst_survival": 0.9351208011748564,
+      "worst_completion": 0.06487919882514359,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.4856818400361581,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 1.0,
+      "worst_survival": 0.8385472358193286,
+      "worst_completion": 0.16145276418067145,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 0.9299101233843305,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 2.0,
+      "worst_survival": 0.624143839726159,
+      "worst_completion": 0.37585616027384094,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 1.6609742414237718,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 4.0,
+      "worst_survival": 0.2933848036361026,
+      "worst_completion": 0.7066151963638974,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 2.548629945983179,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 8.0,
+      "worst_survival": 0.04972520739739771,
+      "worst_completion": 0.9502747926026023,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.1073387741270224,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "silent",
+      "budget": 16.0,
+      "worst_survival": 0.0010645616103040058,
+      "worst_completion": 0.998935438389696,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 0,
+      "restricted_mean_at_that_scenario": 3.209944835637138,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 0.5,
+      "worst_survival": 0.9245571949315465,
+      "worst_completion": 0.07544280506845347,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.483747614776255,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 1.0,
+      "worst_survival": 0.8091906134516536,
+      "worst_completion": 0.19080938654834645,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 0.918049138391588,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 2.0,
+      "worst_survival": 0.5670419960733104,
+      "worst_completion": 0.4329580039266896,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 1.6040506073973362,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 4.0,
+      "worst_survival": 0.2377969183754523,
+      "worst_completion": 0.7622030816245478,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.3700124696633087,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 8.0,
+      "worst_survival": 0.03506813543725214,
+      "worst_completion": 0.9649318645627478,
+      "fixed_faults": [
+        2
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.797131323331616,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    },
+    {
+      "case": "shared_witness",
+      "method": "residual_cut",
+      "behavior": "selective",
+      "budget": 16.0,
+      "worst_survival": 0.0007012121551784791,
+      "worst_completion": 0.9992987878448215,
+      "fixed_faults": [
+        1
+      ],
+      "suppressed_blocker": 1,
+      "restricted_mean_at_that_scenario": 2.8674873209977263,
+      "theorem_optimal_static_exponent": 0.3329376854599406,
+      "theorem_optimal_adaptive_exponent": 0.48888888888888893
+    }
+  ],
+  "wall_seconds": 0.11266250000335276
+}

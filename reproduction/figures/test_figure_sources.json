@@ -1,0 +1,8 @@
+{
+  "stage": "test",
+  "sources": [
+    "../results/original_4b.json",
+    "../results/original_8b.json"
+  ],
+  "generator": "scripts/plot_record_results.py"
+}

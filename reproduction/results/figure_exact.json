@@ -1,0 +1,10 @@
+{
+  "kind": "analytic_curves_not_fitted_empirical_tails",
+  "k": 4,
+  "singleton_rate": 1.2,
+  "joint_rate": 1.0,
+  "crossover_budget": 53.78513249631509,
+  "survival_at_crossover": 4.379391271157221e-24,
+  "budget2_static_completion": 0.8646647167633873,
+  "budget2_progress_completion": 0.22127708896368314
+}

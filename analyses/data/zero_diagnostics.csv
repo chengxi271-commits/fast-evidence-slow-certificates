@@ -1,0 +1,9 @@
+﻿model,method,condition,positive_episodes,empty_state_zero,logged_decisions,logged_zero,exact_first_request_cached,first_request_missing
+4,static_fitted,silent,36,36,135,135,4,32
+4,static_fitted,selective,36,36,135,135,4,32
+4,residual_cut,silent,36,36,132,132,12,24
+4,residual_cut,selective,36,36,132,132,12,24
+8,static_fitted,silent,36,36,135,135,4,32
+8,static_fitted,selective,36,36,135,135,4,32
+8,residual_cut,silent,36,36,132,132,15,21
+8,residual_cut,selective,36,36,132,132,15,21

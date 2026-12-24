@@ -1,0 +1,41 @@
+{
+  "kind": "constructed_signed_report_representation_and_verifier_controls",
+  "traces": 781,
+  "checked_prefixes": 2930,
+  "four_value_states": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "readouts": [
+    "verified_list",
+    "verified_set",
+    "positive_negative_projection",
+    "full_checkpoint"
+  ],
+  "all_prefix_readouts_equal": true,
+  "invalid_load_controls": [
+    {
+      "invalid_submissions": 0,
+      "valid_records_retained": 2,
+      "certificate_replay": true
+    },
+    {
+      "invalid_submissions": 1,
+      "valid_records_retained": 2,
+      "certificate_replay": true
+    },
+    {
+      "invalid_submissions": 8,
+      "valid_records_retained": 2,
+      "certificate_replay": true
+    },
+    {
+      "invalid_submissions": 64,
+      "valid_records_retained": 2,
+      "certificate_replay": true
+    }
+  ],
+  "scope": "The readout asks whether opposing source reports both exist; no world-truth, distributed-consensus or denial-of-service performance claim is tested."
+}

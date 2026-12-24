@@ -1,0 +1,144 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "method": "zero-only-uniform-call-v1",
+  "versions": {
+    "vllm": "0.11.0",
+    "torch": "2.8.0",
+    "transformers": "4.57.6",
+    "scipy": "1.15.3",
+    "numpy": "2.2.6"
+  },
+  "units": 144,
+  "seed_source": "paired archived full unit keys",
+  "threshold": 1e-12,
+  "calibration": {
+    "conjunction:0:all": {
+      "samples": 8,
+      "marks": {
+        "2": 3,
+        "0": 4,
+        "6": 1
+      },
+      "mean_tokens": 2800.0
+    },
+    "conjunction:0:ps_network": {
+      "samples": 8,
+      "marks": {
+        "2": 4,
+        "0": 4
+      },
+      "mean_tokens": 2798.5
+    },
+    "conjunction:0:ps_process": {
+      "samples": 8,
+      "marks": {
+        "2": 4,
+        "0": 4
+      },
+      "mean_tokens": 2799.125
+    },
+    "conjunction:0:reg_process": {
+      "samples": 8,
+      "marks": {
+        "6": 4,
+        "0": 4
+      },
+      "mean_tokens": 2801.0
+    },
+    "conjunction:0:reg_write": {
+      "samples": 8,
+      "marks": {
+        "6": 2,
+        "0": 4,
+        "2": 2
+      },
+      "mean_tokens": 2802.25
+    },
+    "conjunction:1:all": {
+      "samples": 8,
+      "marks": {
+        "13": 3,
+        "0": 4,
+        "9": 1
+      },
+      "mean_tokens": 1944.375
+    },
+    "conjunction:1:ps_network": {
+      "samples": 8,
+      "marks": {
+        "13": 2,
+        "0": 4,
+        "1": 2
+      },
+      "mean_tokens": 1942.25
+    },
+    "conjunction:1:ps_process": {
+      "samples": 8,
+      "marks": {
+        "13": 3,
+        "0": 4,
+        "8": 1
+      },
+      "mean_tokens": 1946.0
+    },
+    "conjunction:1:reg_process": {
+      "samples": 8,
+      "marks": {
+        "4": 3,
+        "13": 1,
+        "0": 4
+      },
+      "mean_tokens": 1941.0
+    },
+    "conjunction:1:reg_write": {
+      "samples": 8,
+      "marks": {
+        "13": 4,
+        "0": 4
+      },
+      "mean_tokens": 1946.625
+    },
+    "conjunction:2:all": {
+      "samples": 8,
+      "marks": {
+        "2": 4,
+        "0": 4
+      },
+      "mean_tokens": 2950.0
+    },
+    "conjunction:2:ps_network": {
+      "samples": 8,
+      "marks": {
+        "2": 3,
+        "0": 5
+      },
+      "mean_tokens": 2949.125
+    },
+    "conjunction:2:ps_process": {
+      "samples": 8,
+      "marks": {
+        "2": 4,
+        "0": 4
+      },
+      "mean_tokens": 2949.25
+    },
+    "conjunction:2:reg_process": {
+      "samples": 8,
+      "marks": {
+        "2": 4,
+        "0": 4
+      },
+      "mean_tokens": 2951.625
+    },
+    "conjunction:2:reg_write": {
+      "samples": 8,
+      "marks": {
+        "10": 2,
+        "0": 4,
+        "2": 2
+      },
+      "mean_tokens": 2951.625
+    }
+  }
+}

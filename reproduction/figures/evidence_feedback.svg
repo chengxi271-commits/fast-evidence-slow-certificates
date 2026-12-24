@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 380" width="1160" height="380" font-family="Arial">
+  <rect width="1160" height="380" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555" />
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#24475D" />
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#21796F" />
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#B96828" />
+    </marker>
+  <marker id="route-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#657480" /></marker><marker id="route-feedback" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#24475D" /></marker><marker id="route-hidden" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#B96828" /></marker><marker id="route-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#D7DFE3" /></marker></defs>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M 165 176 H 190 V 106 H 221" stroke="#657480" stroke-width="2" marker-end="url(#route-ink)" /><path d="M 190 176 H 221" stroke="#657480" stroke-width="2" marker-end="url(#route-ink)" /><path d="M 190 176 V 246 H 221" stroke="#657480" stroke-width="2" marker-end="url(#route-ink)" /><path d="M 389 106 H 419 V 176 H 534" stroke="#657480" stroke-width="2" marker-end="url(#route-ink)" /><path d="M 389 176 H 419" stroke="#657480" stroke-width="2" /><path d="M 389 246 H 419 V 176" stroke="#B96828" stroke-width="2" /><path d="M 305 270 V 292 H 355" stroke="#B96828" stroke-width="2" marker-end="url(#route-hidden)" stroke-dasharray="6 5" /><path d="M 623 215 V 340 H 90 V 215" stroke="#24475D" stroke-width="2.8" marker-end="url(#route-feedback)" /><path d="M 746 45 V 375" stroke="#D7DFE3" stroke-width="1" /></g><rect x="15.0" y="137.0" width="150.0" height="78.0" fill="#EDF3F7" stroke="#24475D" stroke-width="2" rx="8" />
+  <text x="90.0" y="172.0" font-size="20" fill="#23323C" text-anchor="middle" font-weight="bold">Allocate effort</text>
+  <text x="90.0" y="194.0" font-size="20" fill="#23323C" text-anchor="middle" font-weight="bold">x(t)</text>
+  <rect x="221.0" y="82.0" width="168.0" height="48.0" fill="#FFFFFF" stroke="#9AA8B1" stroke-width="2" rx="8" />
+  <text x="305.0" y="113.7" font-size="22" fill="#23323C" text-anchor="middle" font-weight="bold">Owner 1</text>
+  <rect x="221.0" y="152.0" width="168.0" height="48.0" fill="#FFFFFF" stroke="#9AA8B1" stroke-width="2" rx="8" />
+  <text x="305.0" y="183.7" font-size="22" fill="#23323C" text-anchor="middle" font-weight="bold">Owner 2</text>
+  <rect x="221.0" y="222.0" width="168.0" height="48.0" fill="#FFF5EB" stroke="#B96828" stroke-width="2" rx="8" />
+  <text x="305.0" y="253.7" font-size="22" fill="#23323C" text-anchor="middle" font-weight="bold">Owner 3</text>
+  <rect x="534.0" y="137.0" width="178.0" height="78.0" fill="#EDF7F4" stroke="#21796F" stroke-width="2" rx="8" />
+  <text x="623.0" y="171.7" font-size="22" fill="#23323C" text-anchor="middle" font-weight="bold">Validate &amp; pool</text>
+  <text x="623.0" y="195.7" font-size="22" fill="#23323C" text-anchor="middle" font-weight="bold">E(t)</text>
+  <circle cx="828.0" cy="213.0" r="22.0" fill="#FFFFFF" stroke="#B96828" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="828.0" y="222.1" font-size="26" fill="#23323C" text-anchor="middle" font-weight="bold">a</text>
+  <circle cx="909.0" cy="213.0" r="22.0" fill="#E6F3EF" stroke="#21796F" stroke-width="2" />
+  <text x="909.0" y="222.1" font-size="26" fill="#23323C" text-anchor="middle" font-weight="bold">b</text>
+  <circle cx="1010.0" cy="213.0" r="22.0" fill="#FFFFFF" stroke="#B96828" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="1010.0" y="222.1" font-size="26" fill="#23323C" text-anchor="middle" font-weight="bold">a</text>
+  <circle cx="1091.0" cy="213.0" r="22.0" fill="#E6F3EF" stroke="#21796F" stroke-width="2" />
+  <text x="1091.0" y="222.1" font-size="26" fill="#23323C" text-anchor="middle" font-weight="bold">c</text>
+  <rect x="774.0" y="327.0" width="376.0" height="46.0" fill="#FFF5EB" stroke="#E5C3A5" stroke-width="2" rx="8" />
+  <text x="962.0" y="358.1" font-size="23" fill="#23323C" text-anchor="middle" font-weight="bold">Both witnesses still lack a</text>
+  <text x="12.0" y="26.0" font-size="23" fill="#23323C" text-anchor="start" font-weight="600">(a) Feedback-guided discovery</text>
+  <text x="770.0" y="26.0" font-size="23" fill="#23323C" text-anchor="start" font-weight="600">(b) Evidence versus completion</text>
+  <text x="307.0" y="62.0" font-size="18" fill="#657480" text-anchor="middle">Fixed owners; fault status hidden</text>
+  <text x="470.0" y="142.0" font-size="18" fill="#657480" text-anchor="middle">Delivered</text>
+  <text x="470.0" y="165.0" font-size="18" fill="#657480" text-anchor="middle">marks</text>
+  <text x="496.0" y="255.0" font-size="18" fill="#B96828" text-anchor="middle">can deliver {b, c}</text>
+  <text x="444.0" y="297.0" font-size="19" fill="#B96828" text-anchor="middle">withheld {a}</text>
+  <text x="444.0" y="321.0" font-size="17" fill="#657480" text-anchor="middle">unobserved</text>
+  <text x="339.0" y="372.0" font-size="20" fill="#24475D" text-anchor="middle" font-weight="600">Verified evidence guides the next allocation</text>
+  <text x="963.0" y="69.0" font-size="26" fill="#23323C" text-anchor="middle" font-weight="600">Query: a ∧ (b ∨ c)</text>
+  <text x="963.0" y="108.0" font-size="22" fill="#21796F" text-anchor="middle">Verified evidence  E = {b, c}</text>
+  <text x="963.0" y="155.0" font-size="20" fill="#657480" text-anchor="middle">Sufficient witnesses</text>
+  <text x="868.0" y="221.0" font-size="25" fill="#657480" text-anchor="middle">+</text>
+  <text x="1050.0" y="221.0" font-size="25" fill="#657480" text-anchor="middle">+</text>
+  <text x="868.0" y="268.0" font-size="21" fill="#23323C" text-anchor="middle">{a, b}</text>
+  <text x="1050.0" y="268.0" font-size="21" fill="#23323C" text-anchor="middle">{a, c}</text>
+  <text x="963.0" y="309.0" font-size="18" fill="#657480" text-anchor="middle">Dashed a: missing   •   Filled b, c: observed</text>
+</svg>

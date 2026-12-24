@@ -1,0 +1,19 @@
+{
+  "upstream_commit": "4ca0458cc98ff6e69dc786ebbde5907feea61609",
+  "models": [
+    {
+      "model": "FacebookAI/roberta-large-mnli",
+      "revision": "2a8f12d27941090092df78e4ba6f0928eb5eac98"
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    }
+  ],
+  "top_k": 3,
+  "device": "cpu",
+  "threads": 2,
+  "graphs": 480,
+  "compute_seconds": 566.7944783493876,
+  "scope": "Public owner-local records only; no private witnesses or model outcomes"
+}

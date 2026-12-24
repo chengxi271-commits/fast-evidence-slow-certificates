@@ -1,0 +1,4386 @@
+{
+  "4B": {
+    "unit": "leave-one-development-source-run-out",
+    "runs": [
+      "host1_bestpractice/01",
+      "host1_bestpractice/02",
+      "host1_default/01",
+      "host1_default/02",
+      "host2_bestpractice/01",
+      "host2_bestpractice/02",
+      "host2_default/01",
+      "host2_default/02"
+    ],
+    "results": [
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.21121554546414617,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.21118209175861888,
+            "relative_objective_loss": 0.00015838656881896445,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.21118209175861888,
+            "relative_objective_loss": 0.00015838656881896445,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21121554546414617,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21121554546414617,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.21118209175861888,
+            "relative_objective_loss": 0.00015838656881896445,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21121554546414617,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21121554546414617,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21121554546414617,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.375,
+        "max_relative_objective_loss": 0.00015838656881896445
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.4888541259288228,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.4399687133359405,
+            "relative_objective_loss": 0.10000000000000007,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.4399687133359405,
+            "relative_objective_loss": 0.10000000000000007,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.4521817770743839,
+            "relative_objective_loss": 0.07501695681664028,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.375,
+        "max_relative_objective_loss": 0.10000000000000007
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.1300622673104749,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.6666666666666666,
+            "full_development_objective": 0.13005592404734037,
+            "relative_objective_loss": 4.8770971517755914e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.6666666666666666,
+            "full_development_objective": 0.13005592404734034,
+            "relative_objective_loss": 4.877097151796931e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.13006226731047488,
+            "relative_objective_loss": 2.1340221256771483e-16,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13006226731047488,
+            "relative_objective_loss": 2.1340221256771483e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.6666666666666666,
+            "full_development_objective": 0.13005592404734034,
+            "relative_objective_loss": 4.877097151796931e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.13006226731047488,
+            "relative_objective_loss": 2.1340221256771483e-16,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.13006226731047488,
+            "relative_objective_loss": 2.1340221256771483e-16,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13006226731047488,
+            "relative_objective_loss": 2.1340221256771483e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.6666666666666666,
+        "mean_call_tv": 0.375,
+        "max_relative_objective_loss": 4.877097151796931e-05
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.24861088667072734,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.2833333333333333,
+            "full_development_objective": 0.23443949149744098,
+            "relative_objective_loss": 0.057002311375268386,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.025862068965517238,
+            "full_development_objective": 0.23921646356049786,
+            "relative_objective_loss": 0.03778765779743153,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.24861088667072728,
+            "relative_objective_loss": 2.232852791550499e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.24861088667072728,
+            "relative_objective_loss": 2.232852791550499e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.2833333333333332,
+            "full_development_objective": 0.23443949149744098,
+            "relative_objective_loss": 0.057002311375268386,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.5,
+            "full_development_objective": 0.2215919163268924,
+            "relative_objective_loss": 0.10867975536252444,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.24861088667072734,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.24861088667072734,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.5,
+        "mean_call_tv": 0.136566091954023,
+        "max_relative_objective_loss": 0.10867975536252444
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.2111152161292025,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2111152161292025,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.4888541259288228,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.45207956600361665,
+            "relative_objective_loss": 0.07522603978300176,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4888541259288228,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.125,
+        "max_relative_objective_loss": 0.07522603978300176
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.13562386980108498,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.09777082518576456,
+            "relative_objective_loss": 0.27910311563029594,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.125,
+        "max_relative_objective_loss": 0.27910311563029594
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.13562386980108498,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.09777082518576456,
+            "relative_objective_loss": 0.27910311563029594,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13562386980108498,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.125,
+        "max_relative_objective_loss": 0.27910311563029594
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.1300326707085155,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851554,
+            "relative_objective_loss": -2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13003267070851549,
+            "relative_objective_loss": 2.1345078482504222e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 5.551115123125783e-17,
+        "mean_call_tv": 5.204170427930421e-17,
+        "max_relative_objective_loss": 2.1345078482504222e-16
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.2696592854927799,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.04278074866310158,
+            "full_development_objective": 0.2662306657213549,
+            "relative_objective_loss": 0.012714636416689616,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.031347962382445124,
+            "full_development_objective": 0.2561816635412504,
+            "relative_objective_loss": 0.04998018861801953,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.26965928549277984,
+            "relative_objective_loss": 2.0585662804014265e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.26965928549277984,
+            "relative_objective_loss": 2.0585662804014265e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.04278074866310158,
+            "full_development_objective": 0.2662306657213549,
+            "relative_objective_loss": 0.012714636416689616,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.05974025974025976,
+            "full_development_objective": 0.24207765281507831,
+            "relative_objective_loss": 0.10228326692811059,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.26965928549277984,
+            "relative_objective_loss": 2.0585662804014265e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.26965928549277984,
+            "relative_objective_loss": 2.0585662804014265e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.05974025974025976,
+        "mean_call_tv": 0.022081214931113535,
+        "max_relative_objective_loss": 0.10228326692811059
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.05681387773653511,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.3999999999999999,
+            "full_development_objective": 0.04953339541518892,
+            "relative_objective_loss": 0.12814619616545475,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.1,
+            "full_development_objective": 0.04697482149567831,
+            "relative_objective_loss": 0.17318050858073414,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.4,
+            "full_development_objective": 0.04953339541518892,
+            "relative_objective_loss": 0.12814619616545475,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.05681387773653511,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.4,
+        "mean_call_tv": 0.11250000000000004,
+        "max_relative_objective_loss": 0.17318050858073414
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.05681387773653511,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.3999999999999999,
+            "full_development_objective": 0.04953339541518892,
+            "relative_objective_loss": 0.12814619616545475,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.1,
+            "full_development_objective": 0.04697482149567831,
+            "relative_objective_loss": 0.17318050858073414,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.4,
+            "full_development_objective": 0.04953339541518892,
+            "relative_objective_loss": 0.12814619616545475,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.05681387773653511,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.056813877736535096,
+            "relative_objective_loss": 2.442675691346115e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.4,
+        "mean_call_tv": 0.11250000000000004,
+        "max_relative_objective_loss": 0.17318050858073414
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.21512315800795956,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21512315800795956,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.275595976298746,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.24865725084543464,
+            "relative_objective_loss": 0.09774716530734028,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.24865725084543464,
+            "relative_objective_loss": 0.09774716530734028,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.275595976298746,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.09774716530734028
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.09186532543291534,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.04973145016908693,
+            "relative_objective_loss": 0.4586482991844042,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.04973145016908693,
+            "relative_objective_loss": 0.4586482991844042,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.4586482991844042
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.09186532543291534,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.04973145016908693,
+            "relative_objective_loss": 0.4586482991844042,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.04973145016908693,
+            "relative_objective_loss": 0.4586482991844042,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.09186532543291534,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.4586482991844042
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.13229044366907544,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13229044366907544,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 8.326672684688674e-17,
+        "mean_call_tv": 2.0816681711721685e-17,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.16262013562519312,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.02972972972972973,
+            "full_development_objective": 0.15498992565483244,
+            "relative_objective_loss": 0.046920450170738925,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.02972972972972976,
+            "full_development_objective": 0.1549899256548324,
+            "relative_objective_loss": 0.0469204501707391,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.16262013562519312,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.1626201356251931,
+            "relative_objective_loss": 1.7067736113318686e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.06029106029106031,
+            "full_development_objective": 0.14681848212871343,
+            "relative_objective_loss": 0.09716910784590255,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.020126509488211652,
+            "full_development_objective": 0.15726096333572967,
+            "relative_objective_loss": 0.03295515815959758,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 1.1102230246251565e-16,
+            "full_development_objective": 0.1626201356251931,
+            "relative_objective_loss": 1.7067736113318686e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 1.1102230246251565e-16,
+            "full_development_objective": 0.1626201356251931,
+            "relative_objective_loss": 1.7067736113318686e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.06029106029106031,
+        "mean_call_tv": 0.01748462865484146,
+        "max_relative_objective_loss": 0.09716910784590255
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.03226482972236114,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.16666666666666666,
+            "full_development_objective": 0.023878316101148545,
+            "relative_objective_loss": 0.25992740991905255,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.16666666666666666,
+            "full_development_objective": 0.023878316101148545,
+            "relative_objective_loss": 0.25992740991905255,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.03226482972236114,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.9999999999999999,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": 1.0,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.9999999999999999,
+        "mean_call_tv": 0.16666666666666669,
+        "max_relative_objective_loss": 1.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.03226482972236114,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.16666666666666666,
+            "full_development_objective": 0.023878316101148545,
+            "relative_objective_loss": 0.25992740991905255,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.16666666666666666,
+            "full_development_objective": 0.023878316101148545,
+            "relative_objective_loss": 0.25992740991905255,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.03226482972236114,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.9999999999999999,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": 1.0,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.03226482972236113,
+            "relative_objective_loss": 2.150606082107487e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.9999999999999999,
+        "mean_call_tv": 0.16666666666666669,
+        "max_relative_objective_loss": 1.0
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.14066016504126033,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10175010175010175,
+            "relative_objective_loss": 0.27662460995794336,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.09380863039399624,
+            "relative_objective_loss": 0.3330831769856161,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.3330831769856161
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.18754688672168043,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10175010175010175,
+            "relative_objective_loss": 0.4574684574684575,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.14071294559099437,
+            "relative_objective_loss": 0.24971857410881806,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18754688672168043,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.4574684574684575
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.14066016504126033,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10175010175010175,
+            "relative_objective_loss": 0.27662460995794336,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.09380863039399624,
+            "relative_objective_loss": 0.3330831769856161,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.3330831769856161
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.14066016504126033,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10175010175010175,
+            "relative_objective_loss": 0.27662460995794336,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.09380863039399624,
+            "relative_objective_loss": 0.3330831769856161,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14066016504126033,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.3330831769856161
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.05904117137684012,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.06666666666666674,
+            "full_development_objective": 0.04947229551451187,
+            "relative_objective_loss": 0.16207124010554097,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.1,
+            "full_development_objective": 0.04879953152449737,
+            "relative_objective_loss": 0.1734660680590799,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05904117137684012,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05904117137684012,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.4000000000000001,
+            "full_development_objective": 0.032985882042485815,
+            "relative_objective_loss": 0.4413071205524036,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05904117137684012,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05904117137684012,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05904117137684012,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.4000000000000001,
+        "mean_call_tv": 0.07083333333333336,
+        "max_relative_objective_loss": 0.4413071205524036
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.06596306068601583,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.08333333333333331,
+            "full_development_objective": 0.049815681976686274,
+            "relative_objective_loss": 0.2447942612334361,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.16666666666666669,
+            "full_development_objective": 0.04879953152449737,
+            "relative_objective_loss": 0.2601991020886199,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.06596306068601583,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.06596306068601583,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.03736548425667597,
+            "relative_objective_loss": 0.4335392586687923,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.06596306068601582,
+            "relative_objective_loss": 2.1038726316646717e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.06596306068601583,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.06596306068601583,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.33333333333333337,
+        "mean_call_tv": 0.07291666666666671,
+        "max_relative_objective_loss": 0.4335392586687923
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.05904117137684011,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.06666666666666662,
+            "full_development_objective": 0.04947229551451187,
+            "relative_objective_loss": 0.1620712401055409,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.10000000000000003,
+            "full_development_objective": 0.04879953152449737,
+            "relative_objective_loss": 0.17346606805907983,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.3999999999999999,
+            "full_development_objective": 0.032985882042485815,
+            "relative_objective_loss": 0.44130712055240356,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.3999999999999999,
+        "mean_call_tv": 0.07083333333333341,
+        "max_relative_objective_loss": 0.44130712055240356
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.05904117137684011,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.06666666666666662,
+            "full_development_objective": 0.04947229551451187,
+            "relative_objective_loss": 0.1620712401055409,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.10000000000000003,
+            "full_development_objective": 0.04879953152449737,
+            "relative_objective_loss": 0.17346606805907983,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.3999999999999999,
+            "full_development_objective": 0.032985882042485815,
+            "relative_objective_loss": 0.44130712055240356,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 1.3877787807814457e-16,
+            "full_development_objective": 0.059041171376840104,
+            "relative_objective_loss": 1.1752635901511137e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.3999999999999999,
+        "mean_call_tv": 0.07083333333333341,
+        "max_relative_objective_loss": 0.44130712055240356
+      }
+    ],
+    "interpretation": "Empty-state fitted policy sensitivity only; no test tuning, no performance CI, no causal nonstationarity estimate."
+  },
+  "8B": {
+    "unit": "leave-one-development-source-run-out",
+    "runs": [
+      "host1_bestpractice/01",
+      "host1_bestpractice/02",
+      "host1_default/01",
+      "host1_default/02",
+      "host2_bestpractice/01",
+      "host2_bestpractice/02",
+      "host2_default/01",
+      "host2_default/02"
+    ],
+    "results": [
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.21159542953872196,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21159542953872196,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.4403992953611274,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4403992953611274,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.3915235158811726,
+            "relative_objective_loss": 0.11098060327248394,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4403992953611274,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4403992953611274,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.39137028521109535,
+            "relative_objective_loss": 0.1113285390473394,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.407147704139335,
+            "relative_objective_loss": 0.07550327980094992,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4403992953611274,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4403992953611274,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.375,
+        "max_relative_objective_loss": 0.1113285390473394
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.04164410944071962,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": 1.0,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.3333333333333333,
+            "full_development_objective": 0.034340069710341516,
+            "relative_objective_loss": 0.17539190604556937,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.04999999999999981,
+            "full_development_objective": 0.03888629646912428,
+            "relative_objective_loss": 0.06622336288691882,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.04999999999999992,
+            "full_development_objective": 0.038886296469124275,
+            "relative_objective_loss": 0.06622336288691899,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.1791666666666668,
+        "max_relative_objective_loss": 1.0
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.04164410944071962,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": 1.0,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.3333333333333333,
+            "full_development_objective": 0.034340069710341516,
+            "relative_objective_loss": 0.17539190604556937,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.04999999999999981,
+            "full_development_objective": 0.03888629646912428,
+            "relative_objective_loss": 0.06622336288691882,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.04999999999999992,
+            "full_development_objective": 0.038886296469124275,
+            "relative_objective_loss": 0.06622336288691899,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 3.608224830031759e-16,
+            "full_development_objective": 0.04164410944071957,
+            "relative_objective_loss": 1.1663656152016696e-15,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.1791666666666668,
+        "max_relative_objective_loss": 1.0
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.13032075195073875,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.1140306579568964,
+            "relative_objective_loss": 0.12500000000000003,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.13032075195073875,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.33333333333333337,
+        "mean_call_tv": 0.04166666666666671,
+        "max_relative_objective_loss": 0.12500000000000003
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.25388944525156215,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.03039513677811556,
+            "full_development_objective": 0.24587941821146891,
+            "relative_objective_loss": 0.03154927150341612,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.30476190476190473,
+            "full_development_objective": 0.224808251785242,
+            "relative_objective_loss": 0.11454274295453888,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2538894452515621,
+            "relative_objective_loss": 2.1864300493569365e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2538894452515621,
+            "relative_objective_loss": 2.1864300493569365e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.588235294117647,
+            "full_development_objective": 0.23182828478945644,
+            "relative_objective_loss": 0.08689278296010602,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.30534351145038163,
+            "full_development_objective": 0.23965709786954276,
+            "relative_objective_loss": 0.05605726290794605,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2538894452515621,
+            "relative_objective_loss": 2.1864300493569365e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2538894452515621,
+            "relative_objective_loss": 2.1864300493569365e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.588235294117647,
+        "mean_call_tv": 0.15359198088850615,
+        "max_relative_objective_loss": 0.11454274295453888
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "conjunction",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.0,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.0,
+            "relative_objective_loss": null,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": null
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.21147237642083003,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.2114500185018766,
+            "relative_objective_loss": 0.00010572500925095641,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.21147237642083003,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.00010572500925095641
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.4520182615377661,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.4402269614556838,
+            "relative_objective_loss": 0.026085893171590654,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.4402269614556838,
+            "relative_objective_loss": 0.026085893171590654,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.4520182615377661,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.026085893171590654
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.13560547846132984,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.13560547846132984,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13560547846132984,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.1302570949411401,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.6666666666666667,
+            "full_development_objective": 0.13023164954663105,
+            "relative_objective_loss": 0.0001953474743202856,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.6666666666666666,
+            "full_development_objective": 0.13024649148513562,
+            "relative_objective_loss": 8.140405717840957e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13025709494114007,
+            "relative_objective_loss": 2.1308302344813508e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13025709494114007,
+            "relative_objective_loss": 2.1308302344813508e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 8.326672684688674e-17,
+            "full_development_objective": 0.13025709494114007,
+            "relative_objective_loss": 2.1308302344813508e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.13025285335156872,
+            "relative_objective_loss": 3.2563213338179736e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13025709494114007,
+            "relative_objective_loss": 2.1308302344813508e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.13025709494114007,
+            "relative_objective_loss": 2.1308302344813508e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.6666666666666667,
+        "mean_call_tv": 0.20833333333333334,
+        "max_relative_objective_loss": 0.0001953474743202856
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.26189360717704874,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.46862745098039216,
+            "full_development_objective": 0.2345765892563922,
+            "relative_objective_loss": 0.1043057836161283,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.027450980392156904,
+            "full_development_objective": 0.2510844535774579,
+            "relative_objective_loss": 0.04127307159614435,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2618936071770488,
+            "relative_objective_loss": -2.1196069590858876e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2618936071770488,
+            "relative_objective_loss": -2.1196069590858876e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.04865310610225393,
+            "full_development_objective": 0.25393974635467653,
+            "relative_objective_loss": 0.030370580282989237,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.020567667626491065,
+            "full_development_objective": 0.25224735763963,
+            "relative_objective_loss": 0.03683270333092756,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2618936071770488,
+            "relative_objective_loss": -2.1196069590858876e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2618936071770488,
+            "relative_objective_loss": -2.1196069590858876e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.46862745098039216,
+        "mean_call_tv": 0.07066240063766178,
+        "max_relative_objective_loss": 0.1043057836161283
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.062154144250889644,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.54,
+            "full_development_objective": 0.032801762548040916,
+            "relative_objective_loss": 0.47225140103877455,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.12666666666666662,
+            "full_development_objective": 0.052079757781781075,
+            "relative_objective_loss": 0.16208712372328044,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.10000000000000031,
+            "full_development_objective": 0.05692769369647781,
+            "relative_objective_loss": 0.08408852888899726,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.11999999999999983,
+            "full_development_objective": 0.05696361164488125,
+            "relative_objective_loss": 0.08351064387688194,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.54,
+        "mean_call_tv": 0.11083333333333348,
+        "max_relative_objective_loss": 0.47225140103877455
+      },
+      {
+        "family": "alternatives",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.062154144250889644,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.54,
+            "full_development_objective": 0.032801762548040916,
+            "relative_objective_loss": 0.47225140103877455,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.12666666666666662,
+            "full_development_objective": 0.052079757781781075,
+            "relative_objective_loss": 0.16208712372328044,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.10000000000000031,
+            "full_development_objective": 0.05692769369647781,
+            "relative_objective_loss": 0.08408852888899726,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.11999999999999983,
+            "full_development_objective": 0.05696361164488125,
+            "relative_objective_loss": 0.08351064387688194,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.636779683484747e-16,
+            "full_development_objective": 0.062154144250889595,
+            "relative_objective_loss": 7.814805901161669e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.54,
+        "mean_call_tv": 0.11083333333333348,
+        "max_relative_objective_loss": 0.47225140103877455
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.2153895859135211,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2153895859135211,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.36744442403086536,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.36744442403086536,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.18372221201543268,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.18372221201543268,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.18372221201543268,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.13243059808968863,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.3333333333333333,
+            "full_development_objective": 0.13242840589306407,
+            "relative_objective_loss": 1.655355073664526e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.13243059808968863,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.1324305980896886,
+            "relative_objective_loss": 2.0958582092056588e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.1324305980896886,
+            "relative_objective_loss": 2.0958582092056588e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.3333333333333333,
+            "full_development_objective": 0.13242402171753953,
+            "relative_objective_loss": 4.9659008144353505e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.33333333333333337,
+            "full_development_objective": 0.13242402171753956,
+            "relative_objective_loss": 4.965900814414392e-05,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.1324305980896886,
+            "relative_objective_loss": 2.0958582092056588e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.1324305980896886,
+            "relative_objective_loss": 2.0958582092056588e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.33333333333333337,
+        "mean_call_tv": 0.12500000000000003,
+        "max_relative_objective_loss": 4.9659008144353505e-05
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.20435201678411227,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.03601694915254236,
+            "full_development_objective": 0.19425871500993225,
+            "relative_objective_loss": 0.049391740453646193,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.06941081517352701,
+            "full_development_objective": 0.18303638088907515,
+            "relative_objective_loss": 0.10430841951296245,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2043520167841123,
+            "relative_objective_loss": -1.3582237186800704e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2043520167841123,
+            "relative_objective_loss": -1.3582237186800704e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.03601694915254233,
+            "full_development_objective": 0.19425871500993225,
+            "relative_objective_loss": 0.049391740453646193,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.016032982134677132,
+            "full_development_objective": 0.1993001446620778,
+            "relative_objective_loss": 0.024721420427044425,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2043520167841123,
+            "relative_objective_loss": -1.3582237186800704e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 5.551115123125783e-17,
+            "full_development_objective": 0.2043520167841123,
+            "relative_objective_loss": -1.3582237186800704e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.06941081517352701,
+        "mean_call_tv": 0.019684711951661132,
+        "max_relative_objective_loss": 0.10430841951296245
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.06452861844227914,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.4285714285714286,
+            "full_development_objective": 0.050794940823893915,
+            "relative_objective_loss": 0.21283080205211585,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.06666666666666665,
+            "full_development_objective": 0.05776562560172526,
+            "relative_objective_loss": 0.10480610005006348,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.4285714285714286,
+            "full_development_objective": 0.05079494082389395,
+            "relative_objective_loss": 0.21283080205211533,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.06666666666666662,
+            "full_development_objective": 0.05776562560172526,
+            "relative_objective_loss": 0.10480610005006348,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.4285714285714286,
+        "mean_call_tv": 0.12380952380952381,
+        "max_relative_objective_loss": 0.21283080205211585
+      },
+      {
+        "family": "shared_premise",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.06452861844227914,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.4285714285714286,
+            "full_development_objective": 0.050794940823893915,
+            "relative_objective_loss": 0.21283080205211585,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.06666666666666665,
+            "full_development_objective": 0.05776562560172526,
+            "relative_objective_loss": 0.10480610005006348,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.4285714285714286,
+            "full_development_objective": 0.05079494082389395,
+            "relative_objective_loss": 0.21283080205211533,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.06666666666666662,
+            "full_development_objective": 0.05776562560172526,
+            "relative_objective_loss": 0.10480610005006348,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.06452861844227914,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.4285714285714286,
+        "mean_call_tv": 0.12380952380952381,
+        "max_relative_objective_loss": 0.21283080205211585
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.14069314824368054,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.2770884187686466
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.2344885804061342,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.2344885804061342,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.0,
+        "mean_call_tv": 0.0,
+        "max_relative_objective_loss": 0.0
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.14069314824368054,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.2770884187686466
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 0,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.14069314824368054,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 1.0,
+            "full_development_objective": 0.10170870626525631,
+            "relative_objective_loss": 0.2770884187686466,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.14069314824368054,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 1.0,
+        "mean_call_tv": 0.25,
+        "max_relative_objective_loss": 0.2770884187686466
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "progress",
+        "state": "empty",
+        "full_development_optimum": 0.05903303882406186,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.7999999999999999,
+            "full_development_objective": 0.041271577296505324,
+            "relative_objective_loss": 0.30087323778963193,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.10000000000000009,
+            "full_development_objective": 0.04879595969453729,
+            "relative_objective_loss": 0.17341270809443646,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.8571428571428571,
+            "full_development_objective": 0.04453780888826206,
+            "relative_objective_loss": 0.24554436336913676,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.75,
+            "full_development_objective": 0.05176787285810426,
+            "relative_objective_loss": 0.12306948974133314,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 0.0,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.8571428571428571,
+        "mean_call_tv": 0.31339285714285714,
+        "max_relative_objective_loss": 0.30087323778963193
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "marginal_greedy",
+        "state": "empty",
+        "full_development_optimum": 0.07093909169586993,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.8571428571428572,
+            "full_development_objective": 0.04453780888826206,
+            "relative_objective_loss": 0.3721683232257251,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.1142857142857143,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 0.16783486491272956,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.07093909169586991,
+            "relative_objective_loss": 1.9562962361163728e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.07093909169586991,
+            "relative_objective_loss": 1.9562962361163728e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.909090909090909,
+            "full_development_objective": 0.04754817819155259,
+            "relative_objective_loss": 0.32973235130495976,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.04761904761904759,
+            "full_development_objective": 0.0659510972613807,
+            "relative_objective_loss": 0.07031376234522091,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.07093909169586991,
+            "relative_objective_loss": 1.9562962361163728e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 2.7755575615628914e-17,
+            "full_development_objective": 0.07093909169586991,
+            "relative_objective_loss": 1.9562962361163728e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.909090909090909,
+        "mean_call_tv": 0.24101731601731602,
+        "max_relative_objective_loss": 0.3721683232257251
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "static_fitted",
+        "state": "empty",
+        "full_development_optimum": 0.05903303882406188,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.8,
+            "full_development_objective": 0.041271577296505324,
+            "relative_objective_loss": 0.3008732377896321,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.09999999999999995,
+            "full_development_objective": 0.048795959694537296,
+            "relative_objective_loss": 0.17341270809443654,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.8571428571428572,
+            "full_development_objective": 0.04453780888826206,
+            "relative_objective_loss": 0.24554436336913693,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.75,
+            "full_development_objective": 0.05176787285810426,
+            "relative_objective_loss": 0.12306948974133335,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.8571428571428572,
+        "mean_call_tv": 0.31339285714285714,
+        "max_relative_objective_loss": 0.3008732377896321
+      },
+      {
+        "family": "disjunction",
+        "fault_budget": 1,
+        "method": "residual_cut",
+        "state": "empty",
+        "full_development_optimum": 0.05903303882406188,
+        "folds": [
+          {
+            "left_out": "host1_bestpractice/01",
+            "call_probability_tv": 0.8,
+            "full_development_objective": 0.041271577296505324,
+            "relative_objective_loss": 0.3008732377896321,
+            "support_changed": true
+          },
+          {
+            "left_out": "host1_bestpractice/02",
+            "call_probability_tv": 0.09999999999999995,
+            "full_development_objective": 0.048795959694537296,
+            "relative_objective_loss": 0.17341270809443654,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host1_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_bestpractice/01",
+            "call_probability_tv": 0.8571428571428572,
+            "full_development_objective": 0.04453780888826206,
+            "relative_objective_loss": 0.24554436336913693,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_bestpractice/02",
+            "call_probability_tv": 0.75,
+            "full_development_objective": 0.05176787285810426,
+            "relative_objective_loss": 0.12306948974133335,
+            "support_changed": true
+          },
+          {
+            "left_out": "host2_default/01",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          },
+          {
+            "left_out": "host2_default/02",
+            "call_probability_tv": 0.0,
+            "full_development_objective": 0.05903303882406186,
+            "relative_objective_loss": 2.350850995351076e-16,
+            "support_changed": false
+          }
+        ],
+        "max_call_tv": 0.8571428571428572,
+        "mean_call_tv": 0.31339285714285714,
+        "max_relative_objective_loss": 0.3008732377896321
+      }
+    ],
+    "interpretation": "Empty-state fitted policy sensitivity only; no test tuning, no performance CI, no causal nonstationarity estimate."
+  }
+}

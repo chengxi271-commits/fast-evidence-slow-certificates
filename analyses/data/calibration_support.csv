@@ -1,0 +1,9 @@
+﻿model,predicate,owner0_hits,owner1_hits,owner2_hits,calls_per_owner,owners_ever_hit,n_source_runs_ever_hit
+4,ps_network,0,14,0,40,1,4
+4,ps_process,20,0,20,40,2,4
+4,reg_process,14,17,0,40,2,4
+4,reg_write,0,19,0,40,1,4
+8,ps_network,0,16,0,40,1,4
+8,ps_process,20,0,19,40,2,4
+8,reg_process,7,16,0,40,2,4
+8,reg_write,0,15,2,40,2,4

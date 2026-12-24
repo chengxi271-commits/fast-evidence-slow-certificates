@@ -1,0 +1,359 @@
+{
+  "title": "Evidence feedback and certificate completion",
+  "canvas": {
+    "width": 1160,
+    "height": 380
+  },
+  "style": {
+    "font_family": "Arial",
+    "font_size": 22,
+    "bg_color": "#FFFFFF",
+    "palette": [
+      "#24475D",
+      "#21796F",
+      "#B96828"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "schedule",
+      "label": "Allocate effort\nx(t)",
+      "x": 90,
+      "y": 176,
+      "width": 150,
+      "height": 78,
+      "shape": "rounded",
+      "fill": "#EDF3F7",
+      "stroke": "#24475D",
+      "text_color": "#23323C",
+      "font_size": 20
+    },
+    {
+      "id": "owner1",
+      "label": "Owner 1",
+      "x": 305,
+      "y": 106,
+      "width": 168,
+      "height": 48,
+      "shape": "rounded",
+      "fill": "#FFFFFF",
+      "stroke": "#9AA8B1",
+      "text_color": "#23323C",
+      "font_size": 22
+    },
+    {
+      "id": "owner2",
+      "label": "Owner 2",
+      "x": 305,
+      "y": 176,
+      "width": 168,
+      "height": 48,
+      "shape": "rounded",
+      "fill": "#FFFFFF",
+      "stroke": "#9AA8B1",
+      "text_color": "#23323C",
+      "font_size": 22
+    },
+    {
+      "id": "owner3",
+      "label": "Owner 3",
+      "x": 305,
+      "y": 246,
+      "width": 168,
+      "height": 48,
+      "shape": "rounded",
+      "fill": "#FFF5EB",
+      "stroke": "#B96828",
+      "text_color": "#23323C",
+      "font_size": 22
+    },
+    {
+      "id": "accumulate",
+      "label": "Validate & pool\nE(t)",
+      "x": 623,
+      "y": 176,
+      "width": 178,
+      "height": 78,
+      "shape": "rounded",
+      "fill": "#EDF7F4",
+      "stroke": "#21796F",
+      "text_color": "#23323C",
+      "font_size": 22
+    },
+    {
+      "id": "a1",
+      "label": "a",
+      "x": 828,
+      "y": 213,
+      "width": 44,
+      "height": 44,
+      "shape": "circle",
+      "fill": "#FFFFFF",
+      "stroke": "#B96828",
+      "text_color": "#23323C",
+      "font_size": 26,
+      "dashed_outline": true
+    },
+    {
+      "id": "b",
+      "label": "b",
+      "x": 909,
+      "y": 213,
+      "width": 44,
+      "height": 44,
+      "shape": "circle",
+      "fill": "#E6F3EF",
+      "stroke": "#21796F",
+      "text_color": "#23323C",
+      "font_size": 26
+    },
+    {
+      "id": "a2",
+      "label": "a",
+      "x": 1010,
+      "y": 213,
+      "width": 44,
+      "height": 44,
+      "shape": "circle",
+      "fill": "#FFFFFF",
+      "stroke": "#B96828",
+      "text_color": "#23323C",
+      "font_size": 26,
+      "dashed_outline": true
+    },
+    {
+      "id": "c",
+      "label": "c",
+      "x": 1091,
+      "y": 213,
+      "width": 44,
+      "height": 44,
+      "shape": "circle",
+      "fill": "#E6F3EF",
+      "stroke": "#21796F",
+      "text_color": "#23323C",
+      "font_size": 26
+    },
+    {
+      "id": "incomplete",
+      "label": "Both witnesses still lack a",
+      "x": 962,
+      "y": 350,
+      "width": 376,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#FFF5EB",
+      "stroke": "#E5C3A5",
+      "text_color": "#23323C",
+      "font_size": 23
+    }
+  ],
+  "edges": [],
+  "labels": [
+    {
+      "text": "(a) Feedback-guided discovery",
+      "x": 12,
+      "y": 26,
+      "font_size": 23,
+      "color": "#23323C",
+      "anchor": "start"
+    },
+    {
+      "text": "(b) Evidence versus completion",
+      "x": 770,
+      "y": 26,
+      "font_size": 23,
+      "color": "#23323C",
+      "anchor": "start"
+    },
+    {
+      "text": "Fixed owners; fault status hidden",
+      "x": 307,
+      "y": 62,
+      "font_size": 18,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "Delivered",
+      "x": 470,
+      "y": 142,
+      "font_size": 18,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "marks",
+      "x": 470,
+      "y": 165,
+      "font_size": 18,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "can deliver {b, c}",
+      "x": 496,
+      "y": 255,
+      "font_size": 18,
+      "color": "#B96828",
+      "anchor": "middle"
+    },
+    {
+      "text": "withheld {a}",
+      "x": 444,
+      "y": 297,
+      "font_size": 19,
+      "color": "#B96828",
+      "anchor": "middle"
+    },
+    {
+      "text": "unobserved",
+      "x": 444,
+      "y": 321,
+      "font_size": 17,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "Verified evidence guides the next allocation",
+      "x": 339,
+      "y": 372,
+      "font_size": 20,
+      "color": "#24475D",
+      "anchor": "middle"
+    },
+    {
+      "text": "Query: a ∧ (b ∨ c)",
+      "x": 963,
+      "y": 69,
+      "font_size": 26,
+      "color": "#23323C",
+      "anchor": "middle"
+    },
+    {
+      "text": "Verified evidence  E = {b, c}",
+      "x": 963,
+      "y": 108,
+      "font_size": 22,
+      "color": "#21796F",
+      "anchor": "middle"
+    },
+    {
+      "text": "Sufficient witnesses",
+      "x": 963,
+      "y": 155,
+      "font_size": 20,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "+",
+      "x": 868,
+      "y": 221,
+      "font_size": 25,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "+",
+      "x": 1050,
+      "y": 221,
+      "font_size": 25,
+      "color": "#657480",
+      "anchor": "middle"
+    },
+    {
+      "text": "{a, b}",
+      "x": 868,
+      "y": 268,
+      "font_size": 21,
+      "color": "#23323C",
+      "anchor": "middle"
+    },
+    {
+      "text": "{a, c}",
+      "x": 1050,
+      "y": 268,
+      "font_size": 21,
+      "color": "#23323C",
+      "anchor": "middle"
+    },
+    {
+      "text": "Dashed a: missing   •   Filled b, c: observed",
+      "x": 963,
+      "y": 309,
+      "font_size": 18,
+      "color": "#657480",
+      "anchor": "middle"
+    }
+  ],
+  "route_colors": {
+    "ink": "#657480",
+    "feedback": "#24475D",
+    "hidden": "#B96828",
+    "rule": "#D7DFE3"
+  },
+  "routed_edges": [
+    {
+      "path": "M 165 176 H 190 V 106 H 221",
+      "color": "ink",
+      "width": 2,
+      "arrow": true
+    },
+    {
+      "path": "M 190 176 H 221",
+      "color": "ink",
+      "width": 2,
+      "arrow": true
+    },
+    {
+      "path": "M 190 176 V 246 H 221",
+      "color": "ink",
+      "width": 2,
+      "arrow": true
+    },
+    {
+      "path": "M 389 106 H 419 V 176 H 534",
+      "color": "ink",
+      "width": 2,
+      "arrow": true
+    },
+    {
+      "path": "M 389 176 H 419",
+      "color": "ink",
+      "width": 2,
+      "arrow": false
+    },
+    {
+      "path": "M 389 246 H 419 V 176",
+      "color": "hidden",
+      "width": 2,
+      "arrow": false
+    },
+    {
+      "path": "M 305 270 V 292 H 355",
+      "color": "hidden",
+      "width": 2,
+      "arrow": true,
+      "dash": "6 5"
+    },
+    {
+      "path": "M 623 215 V 340 H 90 V 215",
+      "color": "feedback",
+      "width": 2.8,
+      "arrow": true
+    },
+    {
+      "path": "M 746 45 V 375",
+      "color": "rule",
+      "width": 1,
+      "arrow": false
+    }
+  ],
+  "bold_labels": [
+    "(a) Feedback-guided discovery",
+    "(b) Evidence versus completion",
+    "Verified evidence guides the next allocation",
+    "Query: a ∧ (b ∨ c)"
+  ]
+}

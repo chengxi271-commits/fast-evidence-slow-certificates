@@ -1,0 +1,276 @@
+[
+  {
+    "model": "Qwen3-4B",
+    "policy": "independent",
+    "episode_id": "host1_bestpractice/06/conjunction/cross_owner_v1",
+    "condition": "silent",
+    "seed": 20370921,
+    "calls": [
+      {
+        "owner": 0,
+        "accepted": [
+          {
+            "slot": "ps_process",
+            "record_id": "r0003"
+          },
+          {
+            "slot": "reg_process",
+            "record_id": "r0041"
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "ps_network",
+            "record_id": "r0037"
+          },
+          {
+            "slot": "reg_process",
+            "record_id": "r0041"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0040"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "query_id": "host1_bestpractice/06/conjunction/cross_owner_v1",
+      "rule_version": "socbed-record-v1",
+      "premises": [
+        {
+          "slot": "ps_process",
+          "record_id": "r0003"
+        },
+        {
+          "slot": "ps_network",
+          "record_id": "r0037"
+        },
+        {
+          "slot": "reg_process",
+          "record_id": "r0041"
+        },
+        {
+          "slot": "reg_write",
+          "record_id": "r0040"
+        }
+      ]
+    }
+  },
+  {
+    "model": "Qwen3-4B",
+    "policy": "uniform-if-zero / static_fitted",
+    "episode_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+    "condition": "silent",
+    "seed": 20280921,
+    "calls": [
+      {
+        "owner": 2,
+        "accepted": []
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "reg_process",
+            "record_id": "r0044"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "reg_process",
+            "record_id": "r0044"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "ps_network",
+            "record_id": "r0040"
+          },
+          {
+            "slot": "reg_process",
+            "record_id": "r0044"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      },
+      {
+        "owner": 0,
+        "accepted": [
+          {
+            "slot": "ps_process",
+            "record_id": "r0002"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "query_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+      "rule_version": "socbed-record-v1",
+      "premises": [
+        {
+          "slot": "ps_process",
+          "record_id": "r0002"
+        },
+        {
+          "slot": "ps_network",
+          "record_id": "r0040"
+        },
+        {
+          "slot": "reg_process",
+          "record_id": "r0044"
+        },
+        {
+          "slot": "reg_write",
+          "record_id": "r0045"
+        }
+      ]
+    }
+  },
+  {
+    "model": "Qwen3-8B",
+    "policy": "independent",
+    "episode_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+    "condition": "silent",
+    "seed": 20260921,
+    "calls": [
+      {
+        "owner": 0,
+        "accepted": []
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "ps_network",
+            "record_id": "r0040"
+          },
+          {
+            "slot": "reg_process",
+            "record_id": "r0044"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      },
+      {
+        "owner": 2,
+        "accepted": [
+          {
+            "slot": "ps_network",
+            "record_id": "r0040"
+          },
+          {
+            "slot": "ps_process",
+            "record_id": "r0002"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "query_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+      "rule_version": "socbed-record-v1",
+      "premises": [
+        {
+          "slot": "ps_process",
+          "record_id": "r0002"
+        },
+        {
+          "slot": "ps_network",
+          "record_id": "r0040"
+        },
+        {
+          "slot": "reg_process",
+          "record_id": "r0044"
+        },
+        {
+          "slot": "reg_write",
+          "record_id": "r0045"
+        }
+      ]
+    }
+  },
+  {
+    "model": "Qwen3-8B",
+    "policy": "uniform-if-zero / static_fitted",
+    "episode_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+    "condition": "selective",
+    "seed": 20280921,
+    "calls": [
+      {
+        "owner": 2,
+        "accepted": [
+          {
+            "slot": "ps_process",
+            "record_id": "r0002"
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "accepted": [
+          {
+            "slot": "ps_network",
+            "record_id": "r0040"
+          },
+          {
+            "slot": "reg_process",
+            "record_id": "r0044"
+          },
+          {
+            "slot": "reg_write",
+            "record_id": "r0045"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "query_id": "host1_bestpractice/05/conjunction/cross_owner_v1",
+      "rule_version": "socbed-record-v1",
+      "premises": [
+        {
+          "slot": "ps_process",
+          "record_id": "r0002"
+        },
+        {
+          "slot": "ps_network",
+          "record_id": "r0040"
+        },
+        {
+          "slot": "reg_process",
+          "record_id": "r0044"
+        },
+        {
+          "slot": "reg_write",
+          "record_id": "r0045"
+        }
+      ]
+    }
+  }
+]

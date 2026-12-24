@@ -1,0 +1,34 @@
+{
+  "key_passages": [
+    "[0] (0.781) The Eiffel Tower was completed in 1889 for the World's Fair.",
+    "[1] (0.773) The Eiffel Tower was finished in 1887 for a local exhibition."
+  ],
+  "clusters": {
+    "contradiction": [
+      [
+        "The Eiffel Tower was completed in 1889 for the World's Fair.",
+        "The Eiffel Tower was finished in 1887 for a local exhibition."
+      ]
+    ],
+    "neutral": [],
+    "support": []
+  },
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "label": "contradiction",
+      "weight": 0.5835661518378263
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful and logical assistant."
+    },
+    {
+      "role": "user",
+      "content": "You are an expert retrieval-based QA system.\n\nFollow these steps for each input:\n\nYou will receive a question together with a set of key passages.\n\nEach key passage includes a document number, a confidence score, and a key sentence.\n\nFocusing on the highest-scoring sentence in each document, consult all of the key sentences to determine the correct answer step-by-step.\n\nHow to Answer\nFor every document, start with the key sentence that has the highest confidence score.\n(ex. [0] (0.712) While studying law and philosophy in England and Germany, Iqbal became a member of the London branch of the All India Muslim League.,\n[1] (0.698) While studying culinary arts and music in England and Germany, Iqbal became a member of the London branch of the All India Muslim League.)\n\nTo find the answer, focus on the highest-scoring sentences in each document in key passages, and refer to the clusters.\n\nIt's important to find answers by comparing the key sentences extracted from each document.\n\nUse this evidence to craft your final answer to the question.\n\n* ANSWER EXTRACTION RULES\n- Extract the *exact* noun phrase(s) or term(s) that answer the question.\n- No explanations, no punctuation, no extra text - just the terms.\n\nReference Information as follows:\n\nQuestion: When was the Eiffel Tower completed?\nDocuments:\n[\"The Eiffel Tower was completed in 1889 for the World's Fair.\", 'The Eiffel Tower was finished in 1887 for a local exhibition.']\nKey passages:\n[\"[0] (0.781) The Eiffel Tower was completed in 1889 for the World's Fair.\", '[1] (0.773) The Eiffel Tower was finished in 1887 for a local exhibition.']\nContradictory clusters:\n[[\"The Eiffel Tower was completed in 1889 for the World's Fair.\", 'The Eiffel Tower was finished in 1887 for a local exhibition.']]\nNeutral clusters:\n[]\nSupport clusters:\n[]\n\nYou must provide the final answer as follows:\n\n[\"answer1\", \"answer2\"]\n\n"
+    }
+  ]
+}

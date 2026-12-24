@@ -1,0 +1,1293 @@
+{
+  "original_4b": {
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "methods": "central,independent,vote,remaining_uniform,debate,static_fitted,marginal_greedy,progress,residual_cut",
+    "faults": "none,silent,selective,invalid_reference",
+    "split": "test",
+    "replicates": 3,
+    "seed": 20260921,
+    "token_budget": 24576,
+    "call_budget": 6,
+    "max_model_len": 16384,
+    "batch_size": 8,
+    "prompt_id": "record-map-v2",
+    "response_format": "public-slot to visible-record pointer or null",
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "max_output": 384,
+      "thinking": false
+    },
+    "versions": {
+      "vllm": "0.11.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "task_count": 96,
+    "source_run_count": 24,
+    "calibration_values": {
+      "conjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2557.0
+      },
+      "conjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "4": 1,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2558.0
+      },
+      "conjunction:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2557.875
+      },
+      "conjunction:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "14": 1,
+          "6": 3,
+          "0": 4
+        },
+        "mean_tokens": 2557.0
+      },
+      "conjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 3,
+          "0": 4,
+          "14": 1
+        },
+        "mean_tokens": 2557.0
+      },
+      "conjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2367.625
+      },
+      "conjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2370.375
+      },
+      "conjunction:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2367.25
+      },
+      "conjunction:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2368.375
+      },
+      "conjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2368.375
+      },
+      "conjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.0
+      },
+      "conjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2767.0
+      },
+      "conjunction:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.125
+      },
+      "conjunction:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2764.375
+      },
+      "conjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.0
+      },
+      "alternatives:0:all": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2557.0
+      },
+      "alternatives:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2559.5
+      },
+      "alternatives:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2558.75
+      },
+      "alternatives:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2558.0
+      },
+      "alternatives:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2558.0
+      },
+      "alternatives:1:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2368.375
+      },
+      "alternatives:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2371.375
+      },
+      "alternatives:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2369.625
+      },
+      "alternatives:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "2": 2,
+          "10": 1,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2369.375
+      },
+      "alternatives:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2369.375
+      },
+      "alternatives:2:all": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.0
+      },
+      "alternatives:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2768.0
+      },
+      "alternatives:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2766.625
+      },
+      "alternatives:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2766.0
+      },
+      "alternatives:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.375
+      },
+      "shared_premise:0:all": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2514.0
+      },
+      "shared_premise:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2515.0
+      },
+      "shared_premise:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2514.25
+      },
+      "shared_premise:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2513.5
+      },
+      "shared_premise:1:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2324.25
+      },
+      "shared_premise:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2325.75
+      },
+      "shared_premise:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2325.0
+      },
+      "shared_premise:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2324.875
+      },
+      "shared_premise:2:all": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2721.375
+      },
+      "shared_premise:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2723.0
+      },
+      "shared_premise:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2722.375
+      },
+      "shared_premise:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2721.5
+      },
+      "disjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "2": 2,
+          "0": 6
+        },
+        "mean_tokens": 2457.0
+      },
+      "disjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "2": 1
+        },
+        "mean_tokens": 2457.25
+      },
+      "disjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "2": 1
+        },
+        "mean_tokens": 2458.0
+      },
+      "disjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "0": 8
+        },
+        "mean_tokens": 2268.375
+      },
+      "disjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 8
+        },
+        "mean_tokens": 2268.0
+      },
+      "disjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "0": 8
+        },
+        "mean_tokens": 2269.375
+      },
+      "disjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "2": 1,
+          "3": 1,
+          "0": 6
+        },
+        "mean_tokens": 2665.0
+      },
+      "disjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "1": 1
+        },
+        "mean_tokens": 2665.875
+      },
+      "disjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 2,
+          "3": 1,
+          "0": 5
+        },
+        "mean_tokens": 2666.0
+      }
+    },
+    "correction_counts": {
+      "reused": 6048,
+      "corrected": 3456
+    }
+  },
+  "two_owner_4b": {
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "methods": "independent,static_fitted,marginal_greedy,progress,residual_cut",
+    "faults": "none,silent,selective",
+    "split": "test",
+    "replicates": 3,
+    "seed": 20260921,
+    "token_budget": 24576,
+    "call_budget": 6,
+    "max_model_len": 16384,
+    "batch_size": 8,
+    "prompt_id": "record-map-v2",
+    "response_format": "public-slot to visible-record pointer or null",
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "max_output": 384,
+      "thinking": false
+    },
+    "versions": {
+      "vllm": "0.11.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "task_count": 24,
+    "source_run_count": 24,
+    "calibration_values": {
+      "conjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "6": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2803.5
+      },
+      "conjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 2,
+          "6": 2,
+          "0": 4
+        },
+        "mean_tokens": 2805.5
+      },
+      "conjunction:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "6": 1,
+          "2": 3,
+          "0": 4
+        },
+        "mean_tokens": 2802.125
+      },
+      "conjunction:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2803.5
+      },
+      "conjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2803.5
+      },
+      "conjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "13": 3,
+          "0": 4,
+          "12": 1
+        },
+        "mean_tokens": 1944.25
+      },
+      "conjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "9": 1,
+          "13": 3,
+          "0": 4
+        },
+        "mean_tokens": 1946.125
+      },
+      "conjunction:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "13": 4,
+          "0": 4
+        },
+        "mean_tokens": 1947.75
+      },
+      "conjunction:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "12": 2,
+          "13": 2,
+          "0": 4
+        },
+        "mean_tokens": 1943.5
+      },
+      "conjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "8": 1,
+          "13": 1,
+          "0": 5,
+          "12": 1
+        },
+        "mean_tokens": 1942.25
+      },
+      "conjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2954.25
+      },
+      "conjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2956.75
+      },
+      "conjunction:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2954.0
+      },
+      "conjunction:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2954.75
+      },
+      "conjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2954.75
+      }
+    },
+    "allocation_execution": "resource-share-to-call-probability-v1"
+  },
+  "original_8b": {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "methods": "central,independent,vote,remaining_uniform,debate,static_fitted,marginal_greedy,progress,residual_cut",
+    "faults": "none,silent,selective,invalid_reference",
+    "split": "test",
+    "replicates": 3,
+    "seed": 20260921,
+    "token_budget": 24576,
+    "call_budget": 6,
+    "max_model_len": 16384,
+    "batch_size": 8,
+    "prompt_id": "record-map-v2",
+    "response_format": "public-slot to visible-record pointer or null",
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "max_output": 384,
+      "thinking": false
+    },
+    "versions": {
+      "vllm": "0.11.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "task_count": 96,
+    "source_run_count": 24,
+    "calibration_values": {
+      "conjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "2": 2,
+          "0": 4
+        },
+        "mean_tokens": 2554.125
+      },
+      "conjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 5
+        },
+        "mean_tokens": 2551.375
+      },
+      "conjunction:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2551.375
+      },
+      "conjunction:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "6": 3,
+          "0": 4,
+          "14": 1
+        },
+        "mean_tokens": 2554.5
+      },
+      "conjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 1,
+          "6": 1,
+          "0": 4,
+          "2": 1,
+          "10": 1
+        },
+        "mean_tokens": 2555.125
+      },
+      "conjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "3": 1,
+          "10": 1,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2363.0
+      },
+      "conjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 5
+        },
+        "mean_tokens": 2362.75
+      },
+      "conjunction:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2363.5
+      },
+      "conjunction:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "3": 1,
+          "10": 1,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2364.0
+      },
+      "conjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "10": 1,
+          "0": 4
+        },
+        "mean_tokens": 2365.25
+      },
+      "conjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "14": 1,
+          "0": 4
+        },
+        "mean_tokens": 2762.125
+      },
+      "conjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2760.0
+      },
+      "conjunction:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2759.0
+      },
+      "conjunction:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "6": 1,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2763.125
+      },
+      "conjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2763.75
+      },
+      "alternatives:0:all": {
+        "samples": 8,
+        "marks": {
+          "14": 1,
+          "2": 3,
+          "0": 4
+        },
+        "mean_tokens": 2553.25
+      },
+      "alternatives:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2553.0
+      },
+      "alternatives:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2552.375
+      },
+      "alternatives:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "6": 3,
+          "0": 4,
+          "14": 1
+        },
+        "mean_tokens": 2555.5
+      },
+      "alternatives:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 1,
+          "2": 2,
+          "0": 4,
+          "10": 1
+        },
+        "mean_tokens": 2554.875
+      },
+      "alternatives:1:all": {
+        "samples": 8,
+        "marks": {
+          "3": 1,
+          "10": 1,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2364.625
+      },
+      "alternatives:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2364.375
+      },
+      "alternatives:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "10": 1,
+          "0": 4
+        },
+        "mean_tokens": 2364.375
+      },
+      "alternatives:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "3": 1,
+          "10": 1,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2365.625
+      },
+      "alternatives:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "10": 1,
+          "0": 4
+        },
+        "mean_tokens": 2366.875
+      },
+      "alternatives:2:all": {
+        "samples": 8,
+        "marks": {
+          "10": 1,
+          "14": 1,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2762.5
+      },
+      "alternatives:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2761.0
+      },
+      "alternatives:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2760.375
+      },
+      "alternatives:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "14": 3,
+          "0": 4,
+          "2": 1
+        },
+        "mean_tokens": 2765.375
+      },
+      "alternatives:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "14": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2764.75
+      },
+      "shared_premise:0:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2512.5
+      },
+      "shared_premise:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2511.0
+      },
+      "shared_premise:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2510.25
+      },
+      "shared_premise:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "2": 2,
+          "0": 4
+        },
+        "mean_tokens": 2513.5
+      },
+      "shared_premise:1:all": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "6": 1,
+          "0": 4
+        },
+        "mean_tokens": 2321.375
+      },
+      "shared_premise:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2322.375
+      },
+      "shared_premise:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2321.625
+      },
+      "shared_premise:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "6": 1,
+          "0": 4
+        },
+        "mean_tokens": 2323.625
+      },
+      "shared_premise:2:all": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "6": 1,
+          "0": 4
+        },
+        "mean_tokens": 2719.875
+      },
+      "shared_premise:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "6": 1,
+          "2": 3,
+          "0": 4
+        },
+        "mean_tokens": 2719.625
+      },
+      "shared_premise:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "6": 1,
+          "0": 4
+        },
+        "mean_tokens": 2719.5
+      },
+      "shared_premise:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2721.5
+      },
+      "disjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "1": 1
+        },
+        "mean_tokens": 2457.0
+      },
+      "disjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 8
+        },
+        "mean_tokens": 2500.625
+      },
+      "disjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "2": 2,
+          "0": 6
+        },
+        "mean_tokens": 2458.0
+      },
+      "disjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "2": 1
+        },
+        "mean_tokens": 2267.75
+      },
+      "disjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 8
+        },
+        "mean_tokens": 2267.625
+      },
+      "disjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "2": 1
+        },
+        "mean_tokens": 2268.75
+      },
+      "disjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "3": 1,
+          "2": 1,
+          "0": 6
+        },
+        "mean_tokens": 2665.0
+      },
+      "disjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "0": 7,
+          "1": 1
+        },
+        "mean_tokens": 2664.25
+      },
+      "disjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "3": 2,
+          "0": 5,
+          "2": 1
+        },
+        "mean_tokens": 2665.375
+      }
+    },
+    "correction_counts": {
+      "reused": 5472,
+      "corrected": 4032
+    }
+  },
+  "two_owner_8b": {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "methods": "independent,static_fitted,marginal_greedy,progress,residual_cut",
+    "faults": "none,silent,selective",
+    "split": "test",
+    "replicates": 3,
+    "seed": 20260921,
+    "token_budget": 24576,
+    "call_budget": 6,
+    "max_model_len": 16384,
+    "batch_size": 8,
+    "prompt_id": "record-map-v2",
+    "response_format": "public-slot to visible-record pointer or null",
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "max_output": 384,
+      "thinking": false
+    },
+    "versions": {
+      "vllm": "0.11.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "task_count": 24,
+    "source_run_count": 24,
+    "calibration_values": {
+      "conjunction:0:all": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 4,
+          "6": 1
+        },
+        "mean_tokens": 2800.0
+      },
+      "conjunction:0:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2798.5
+      },
+      "conjunction:0:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2799.125
+      },
+      "conjunction:0:reg_process": {
+        "samples": 8,
+        "marks": {
+          "6": 4,
+          "0": 4
+        },
+        "mean_tokens": 2801.0
+      },
+      "conjunction:0:reg_write": {
+        "samples": 8,
+        "marks": {
+          "6": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2802.25
+      },
+      "conjunction:1:all": {
+        "samples": 8,
+        "marks": {
+          "13": 3,
+          "0": 4,
+          "9": 1
+        },
+        "mean_tokens": 1944.375
+      },
+      "conjunction:1:ps_network": {
+        "samples": 8,
+        "marks": {
+          "13": 2,
+          "0": 4,
+          "1": 2
+        },
+        "mean_tokens": 1942.25
+      },
+      "conjunction:1:ps_process": {
+        "samples": 8,
+        "marks": {
+          "13": 3,
+          "0": 4,
+          "8": 1
+        },
+        "mean_tokens": 1946.0
+      },
+      "conjunction:1:reg_process": {
+        "samples": 8,
+        "marks": {
+          "4": 3,
+          "13": 1,
+          "0": 4
+        },
+        "mean_tokens": 1941.0
+      },
+      "conjunction:1:reg_write": {
+        "samples": 8,
+        "marks": {
+          "13": 4,
+          "0": 4
+        },
+        "mean_tokens": 1946.625
+      },
+      "conjunction:2:all": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2950.0
+      },
+      "conjunction:2:ps_network": {
+        "samples": 8,
+        "marks": {
+          "2": 3,
+          "0": 5
+        },
+        "mean_tokens": 2949.125
+      },
+      "conjunction:2:ps_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2949.25
+      },
+      "conjunction:2:reg_process": {
+        "samples": 8,
+        "marks": {
+          "2": 4,
+          "0": 4
+        },
+        "mean_tokens": 2951.625
+      },
+      "conjunction:2:reg_write": {
+        "samples": 8,
+        "marks": {
+          "10": 2,
+          "0": 4,
+          "2": 2
+        },
+        "mean_tokens": 2951.625
+      }
+    },
+    "allocation_execution": "resource-share-to-call-probability-v1"
+  },
+  "auxiliary_models": [
+    {
+      "model": "FacebookAI/roberta-large-mnli",
+      "revision": "2a8f12d27941090092df78e4ba6f0928eb5eac98"
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    }
+  ],
+  "allocation_note": "Resource shares are converted to call probabilities proportional to share/mean cost.",
+  "provenance": "Original-partition correction reran 3456 episodes on 4B and 4032 on 8B; unaffected trajectories and EG-RAG observations were retained. The controlled partition was a separate, subsequently specified evaluation."
+}
