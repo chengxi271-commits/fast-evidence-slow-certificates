@@ -1,6 +1,6 @@
 {
   "kind": "exact_matched_marginal_constructed_worlds_not_llm_performance",
-  "created_at": "2026-09-23T05:37:28.688152+00:00",
+  "created_at": "2026-12-25T01:43:23.139742+00:00",
   "worlds": 60,
   "rate_rows": [
     {
@@ -1304,7 +1304,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "survival": 0.40954414220699886,
+      "survival": 0.4131316607253115,
       "restricted_mean": 3.063842845216971,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -1317,8 +1317,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.06873346164972695,
-      "restricted_mean": 3.8486142485154993,
+      "survival": 0.06957246664800909,
+      "restricted_mean": 3.8575004404249555,
       "fixed_faults": [],
       "suppressed_blocker": 0
     },
@@ -1369,7 +1369,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 4.0,
-      "survival": 0.40954414220699886,
+      "survival": 0.4131316607253115,
       "restricted_mean": 3.063842845216971,
       "fixed_faults": [],
       "suppressed_blocker": 1
@@ -1382,8 +1382,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.06873346164972695,
-      "restricted_mean": 3.8486142485154993,
+      "survival": 0.06957246664800909,
+      "restricted_mean": 3.8575004404249555,
       "fixed_faults": [],
       "suppressed_blocker": 1
     },
@@ -1967,7 +1967,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.07169838246145033,
+      "survival": 0.07174817703034,
       "restricted_mean": 3.62326474737635,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -2032,7 +2032,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.07169838246145033,
+      "survival": 0.07174817703034,
       "restricted_mean": 3.62326474737635,
       "fixed_faults": [],
       "suppressed_blocker": 1
@@ -3254,7 +3254,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "survival": 0.21091615193501567,
+      "survival": 0.21143862253911866,
       "restricted_mean": 2.53501356476892,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -3267,8 +3267,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.014539957821408288,
-      "restricted_mean": 2.835130485779681,
+      "survival": 0.014597281281799053,
+      "restricted_mean": 2.836160670034524,
       "fixed_faults": [],
       "suppressed_blocker": 0
     },
@@ -3319,7 +3319,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 4.0,
-      "survival": 0.21091615193501567,
+      "survival": 0.21143862253911866,
       "restricted_mean": 2.53501356476892,
       "fixed_faults": [],
       "suppressed_blocker": 1
@@ -3332,8 +3332,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.014539957821408288,
-      "restricted_mean": 2.835130485779681,
+      "survival": 0.014597281281799053,
+      "restricted_mean": 2.836160670034524,
       "fixed_faults": [],
       "suppressed_blocker": 1
     },
@@ -3904,7 +3904,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "survival": 0.20266785238106177,
+      "survival": 0.20208039074684142,
       "restricted_mean": 2.3706903211781896,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -3917,8 +3917,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.016391914530984153,
-      "restricted_mean": 2.675223385885225,
+      "survival": 0.01633059227029772,
+      "restricted_mean": 2.6741980888774104,
       "fixed_faults": [],
       "suppressed_blocker": 0
     },
@@ -3969,7 +3969,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 4.0,
-      "survival": 0.20266785238106177,
+      "survival": 0.20208039074684142,
       "restricted_mean": 2.3706903211781896,
       "fixed_faults": [],
       "suppressed_blocker": 1
@@ -3982,8 +3982,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.016391914530984153,
-      "restricted_mean": 2.675223385885225,
+      "survival": 0.01633059227029772,
+      "restricted_mean": 2.6741980888774104,
       "fixed_faults": [],
       "suppressed_blocker": 1
     },
@@ -5305,7 +5305,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.2377984216202423,
+      "survival": 0.237700888275944,
       "restricted_mean": 5.233789885240015,
       "fixed_faults": [
         0
@@ -22105,7 +22105,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.08250428455613437,
+      "survival": 0.0823579845396854,
       "restricted_mean": 3.5186168838608913,
       "fixed_faults": [
         0
@@ -29104,7 +29104,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "survival": 0.05757065355203582,
+      "survival": 0.056983191917815285,
       "restricted_mean": 1.5235108795573327,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -29117,8 +29117,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.0014916180948632072,
-      "restricted_mean": 1.5862964600817038,
+      "survival": 0.0014841243395803988,
+      "restricted_mean": 1.5857453626453641,
       "fixed_faults": [],
       "suppressed_blocker": 0
     },
@@ -29169,7 +29169,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 4.0,
-      "survival": 0.05757065355203582,
+      "survival": 0.056983191917815285,
       "restricted_mean": 1.5235108795573327,
       "fixed_faults": [],
       "suppressed_blocker": 3
@@ -29182,8 +29182,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.0014916180948632072,
-      "restricted_mean": 1.5862964600817038,
+      "survival": 0.0014841243395803988,
+      "restricted_mean": 1.5857453626453641,
       "fixed_faults": [],
       "suppressed_blocker": 3
     },
@@ -30505,7 +30505,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.030674549971898106,
+      "survival": 0.030577016627599124,
       "restricted_mean": 2.94689255006785,
       "fixed_faults": [
         0
@@ -31255,7 +31255,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.06708047839463183,
+      "survival": 0.06715734259202538,
       "restricted_mean": 3.174597796297636,
       "fixed_faults": [
         0
@@ -37504,7 +37504,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "survival": 0.036429980594812,
+      "survival": 0.03598938436914649,
       "restricted_mean": 1.230805165102248,
       "fixed_faults": [],
       "suppressed_blocker": 0
@@ -37517,8 +37517,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.0008601161483417328,
-      "restricted_mean": 1.269369400912232,
+      "survival": 0.0008544958318796238,
+      "restricted_mean": 1.2689560778349784,
       "fixed_faults": [],
       "suppressed_blocker": 0
     },
@@ -37569,7 +37569,7 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 4.0,
-      "survival": 0.036429980594812,
+      "survival": 0.03598938436914649,
       "restricted_mean": 1.230805165102248,
       "fixed_faults": [],
       "suppressed_blocker": 3
@@ -37582,8 +37582,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "survival": 0.0008601161483417328,
-      "restricted_mean": 1.269369400912232,
+      "survival": 0.0008544958318796238,
+      "restricted_mean": 1.2689560778349784,
       "fixed_faults": [],
       "suppressed_blocker": 3
     },
@@ -38905,7 +38905,7 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "survival": 0.01777563331893974,
+      "survival": 0.017702483310715278,
       "restricted_mean": 2.21982531253855,
       "fixed_faults": [
         1
@@ -42739,5 +42739,5 @@
     }
   ],
   "scope": "Exact CTMC evaluation of fixed silence and fixed blocker-selective strategies; not exhaustive optimization over adaptive Byzantine deliveries.",
-  "wall_seconds": 0.8878849111497402
+  "wall_seconds": 2.004302899353206
 }

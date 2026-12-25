@@ -1,6 +1,6 @@
 {
   "kind": "exact_constructed_model_illustrations_not_llm_results",
-  "created_at": "2026-09-21T12:44:20.714109+00:00",
+  "created_at": "2026-12-25T01:43:20.808916+00:00",
   "scope": "Selected static adversary strategies, not exhaustive arbitrary adaptive Byzantine behavior.",
   "numerics": "Matrix exponential for stationary policies; solve_ivp HJB for the no-fault oracle.",
   "cases": 4,
@@ -610,8 +610,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "worst_survival": 0.030723316644048405,
-      "worst_completion": 0.9692766833559516,
+      "worst_survival": 0.03057701662759915,
+      "worst_completion": 0.9694229833724008,
       "fixed_faults": [
         0
       ],
@@ -955,8 +955,8 @@
       "method": "remaining_uniform",
       "behavior": "silent",
       "budget": 4.0,
-      "worst_survival": 0.716771310028948,
-      "worst_completion": 0.283228689971052,
+      "worst_survival": 0.7214269441774824,
+      "worst_completion": 0.27857305582251757,
       "fixed_faults": [
         0
       ],
@@ -970,13 +970,13 @@
       "method": "remaining_uniform",
       "behavior": "silent",
       "budget": 8.0,
-      "worst_survival": 0.21850853107910226,
-      "worst_completion": 0.7814914689208977,
+      "worst_survival": 0.22131084354439673,
+      "worst_completion": 0.7786891564556033,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 0,
-      "restricted_mean_at_that_scenario": 5.450883036193881,
+      "restricted_mean_at_that_scenario": 5.466064493274788,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -985,13 +985,13 @@
       "method": "remaining_uniform",
       "behavior": "silent",
       "budget": 16.0,
-      "worst_survival": 0.0062260034980292965,
-      "worst_completion": 0.9937739965019707,
+      "worst_survival": 0.0063127376762050465,
+      "worst_completion": 0.993687262323795,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 0,
-      "restricted_mean_at_that_scenario": 5.965648233462028,
+      "restricted_mean_at_that_scenario": 5.987691067996441,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -1060,8 +1060,8 @@
       "method": "remaining_uniform",
       "behavior": "selective",
       "budget": 8.0,
-      "worst_survival": 0.07909577744992421,
-      "worst_completion": 0.9209042225500758,
+      "worst_survival": 0.07869340513646202,
+      "worst_completion": 0.9213065948635379,
       "fixed_faults": [
         0
       ],
@@ -1075,13 +1075,13 @@
       "method": "remaining_uniform",
       "behavior": "selective",
       "budget": 16.0,
-      "worst_survival": 0.0005840805132247726,
-      "worst_completion": 0.9994159194867752,
+      "worst_survival": 0.0005832063092244023,
+      "worst_completion": 0.9994167936907756,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 2,
-      "restricted_mean_at_that_scenario": 4.499542948252035,
+      "restricted_mean_at_that_scenario": 4.49910684730268,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -1315,8 +1315,8 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 4.0,
-      "worst_survival": 0.7237157544733926,
-      "worst_completion": 0.27628424552660735,
+      "worst_survival": 0.7214269441774825,
+      "worst_completion": 0.27857305582251746,
       "fixed_faults": [
         0
       ],
@@ -1330,13 +1330,13 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 8.0,
-      "worst_survival": 0.22151090242823582,
-      "worst_completion": 0.7784890975717642,
+      "worst_survival": 0.22131084354439684,
+      "worst_completion": 0.7786891564556031,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 0,
-      "restricted_mean_at_that_scenario": 5.473528025452171,
+      "restricted_mean_at_that_scenario": 5.466064493274788,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -1345,13 +1345,13 @@
       "method": "residual_cut",
       "behavior": "silent",
       "budget": 16.0,
-      "worst_survival": 0.006289821627907083,
-      "worst_completion": 0.993710178372093,
+      "worst_survival": 0.006312737676205052,
+      "worst_completion": 0.9936872623237949,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 0,
-      "restricted_mean_at_that_scenario": 5.994755444965537,
+      "restricted_mean_at_that_scenario": 5.987691067996444,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -1420,8 +1420,8 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 8.0,
-      "worst_survival": 0.07909577744992423,
-      "worst_completion": 0.9209042225500758,
+      "worst_survival": 0.07869340513646207,
+      "worst_completion": 0.9213065948635379,
       "fixed_faults": [
         0
       ],
@@ -1435,13 +1435,13 @@
       "method": "residual_cut",
       "behavior": "selective",
       "budget": 16.0,
-      "worst_survival": 0.0005840805132247731,
-      "worst_completion": 0.9994159194867752,
+      "worst_survival": 0.0005832063092244031,
+      "worst_completion": 0.9994167936907756,
       "fixed_faults": [
         0
       ],
       "suppressed_blocker": 8,
-      "restricted_mean_at_that_scenario": 4.499542948252034,
+      "restricted_mean_at_that_scenario": 4.499106847302682,
       "theorem_optimal_static_exponent": 0.16666666666666663,
       "theorem_optimal_adaptive_exponent": 0.6666666666666667
     },
@@ -2838,5 +2838,5 @@
       "theorem_optimal_adaptive_exponent": 0.48888888888888893
     }
   ],
-  "wall_seconds": 0.11266250000335276
+  "wall_seconds": 0.33272580057382584
 }

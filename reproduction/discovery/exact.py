@@ -1,8 +1,8 @@
 """Exact finite-state survival evaluation; no fitted tail exponents."""
 
 import numpy as np
-from scipy.linalg import expm
 from scipy.integrate import solve_ivp
+from scipy.sparse.linalg import expm_multiply
 from .model import Problem
 
 
@@ -47,12 +47,16 @@ def finite_budget(problem, policy, budgets, faults=frozenset(), behavior="silent
     augmented = np.zeros((n + 1, n + 1))
     augmented[:n, :n] = q
     augmented[:n, n] = 1
+    # Only the row starting at empty evidence is needed. Acting on e0 with
+    # the transpose avoids triangular divided differences at nearly equal rates.
+    e0 = np.zeros(n + 1)
+    e0[0] = 1
     out = []
     for budget in budgets:
-        transition = expm(augmented * budget)
+        first_row = expm_multiply(augmented.T * budget, e0)
         out.append({"budget": budget,
-                    "survival": float(transition[0, :n].sum()),
-                    "restricted_mean": float(transition[0, n])})
+                    "survival": float(first_row[:n].sum()),
+                    "restricted_mean": float(first_row[n])})
     return out
 
 
